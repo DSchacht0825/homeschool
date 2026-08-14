@@ -1,0 +1,556 @@
+[
+  {
+    "id": "unschooling-both-backyard-bug-log",
+    "title": "Backyard Bug Log",
+    "category": "unschooling",
+    "subject": "Nature Study",
+    "gradeBand": "both",
+    "duration": "15-20 min, repeatable anytime",
+    "materials": ["small notebook", "pencil", "magnifying glass (optional)", "bug jar with air holes"],
+    "description": "Kids catch, observe, and sketch insects they find in the yard, then log where and when they found them.",
+    "steps": [
+      "Give each child a bug log notebook to decorate as their own.",
+      "Head outside together and turn over rocks, logs, and mulch to find insects.",
+      "Use a magnifying glass to look closely at legs, wings, and color before letting the bug go.",
+      "Sketch what was found and jot down the date, weather, and where it was hiding.",
+      "Revisit the log weekly and notice which bugs keep showing up in different seasons."
+    ],
+    "principle": "Kids build real scientific observation skill by handling live specimens rather than reading about them — the delight of finding something wiggling under a rock creates the motivation to look closely and record what they see, no worksheet required.",
+    "adaptUp": "A 3rd grader can look up the species name and add a fact about its habitat next to the sketch.",
+    "adaptDown": "A 1st grader can dictate observations for mom to write instead of writing independently.",
+    "tags": ["nature", "insects", "observation", "journaling", "backyard"]
+  },
+  {
+    "id": "unschooling-both-year-of-one-tree",
+    "title": "A Year With One Tree",
+    "category": "unschooling",
+    "subject": "Nature Study",
+    "gradeBand": "both",
+    "duration": "10 min monthly, ongoing all year",
+    "materials": ["one chosen tree nearby", "notebook", "colored pencils", "string for measuring trunk"],
+    "description": "Kids pick a single tree to revisit each month, sketching and noting how it changes across the seasons.",
+    "steps": [
+      "Walk the yard or block together and let each kid pick their tree.",
+      "Take the first sketch and notes on leaves, bark, and anything living in or under it.",
+      "Return to the same tree monthly, adding a new page each visit.",
+      "Measure the trunk with string once a season to see if it's grown.",
+      "At year's end, flip through the pages together and talk about what changed and why."
+    ],
+    "principle": "Watching one thing change slowly over a full year teaches patience and cause-and-effect thinking that no single lesson can — kids come to understand seasons and life cycles as something they witnessed, not something they were told.",
+    "tags": ["nature", "trees", "seasons", "journaling", "observation"]
+  },
+  {
+    "id": "unschooling-both-bird-feeder-watch",
+    "title": "Bird Feeder Watch Log",
+    "category": "unschooling",
+    "subject": "Nature Study",
+    "gradeBand": "both",
+    "duration": "5-10 min daily, ongoing",
+    "materials": ["bird feeder", "birdseed", "notebook", "bird identification app or field guide"],
+    "description": "Kids set up a feeder outside a window and keep a running tally of which birds visit, learning to identify them by sight.",
+    "steps": [
+      "Hang a feeder somewhere visible from a window and stock it with seed.",
+      "Sit together the first few days and try to name what shows up, checking a guide or app for unfamiliar birds.",
+      "Start a simple tally sheet by species, adding a mark each sighting.",
+      "Notice patterns — which birds come at what time of day, or after rain.",
+      "After a month, chart or graph which visitor was most common."
+    ],
+    "principle": "A feeder turns the window into a science station kids return to on their own — repeated identification builds real field skill, and the running tally sneaks in data collection and graphing without ever calling it math.",
+    "adaptUp": "A 3rd grader can research the migration pattern of the most-seen species.",
+    "tags": ["nature", "birds", "observation", "identification", "tally"]
+  },
+  {
+    "id": "unschooling-3rd-weather-and-cloud-journal",
+    "title": "Weather and Cloud Journal",
+    "category": "unschooling",
+    "subject": "Nature Study",
+    "gradeBand": "3rd",
+    "duration": "5 min daily, ongoing",
+    "materials": ["notebook", "pencil", "outdoor thermometer (optional)", "cloud chart or poster"],
+    "description": "A daily habit of stepping outside to name the clouds, note the temperature, and predict tomorrow's weather before checking.",
+    "steps": [
+      "Look up the main cloud types together once (cumulus, stratus, cirrus, nimbus), then keep the poster as a reference.",
+      "Each morning, step outside for a minute and record cloud type, temperature guess, and wind.",
+      "Make a prediction for the next day's weather based on what's observed.",
+      "Check the prediction the next morning and note whether it was right.",
+      "After two weeks, look back through the journal and talk about any patterns noticed."
+    ],
+    "principle": "A 3rd grader can hold a multi-day hypothesis and check it against reality — this is the scientific method in its simplest form, built from a daily habit rather than a lesson, and reading her own predictions back builds real accountability for her thinking.",
+    "adaptDown": "A 1st grader can keep the same log with sky drawings and simple sunny/cloudy/rainy words instead of cloud types.",
+    "tags": ["nature", "weather", "prediction", "journaling", "science"]
+  },
+  {
+    "id": "unschooling-1st-nature-scavenger-hunt",
+    "title": "Five Senses Nature Scavenger Hunt",
+    "category": "unschooling",
+    "subject": "Nature Study",
+    "gradeBand": "1st",
+    "duration": "20-30 min",
+    "materials": ["small basket or bag", "hand-drawn scavenger hunt list (optional)"],
+    "description": "A walk outside hunting for something rough, something smooth, something that smells nice, a certain color, and a sound to describe — engaging every sense, not just sight.",
+    "steps": [
+      "Make a simple list together: something bumpy, something that smells good, something red, a bug, a sound.",
+      "Head outside and search for one item per sense or category.",
+      "Collect small safe items in the basket to bring home and sort.",
+      "Back inside, lay everything out and describe each item out loud.",
+      "Let her arrange the found items into a little nature display."
+    ],
+    "principle": "For a younger child, sensory exploration is the entry point into science — naming textures, smells, and sounds builds the descriptive vocabulary she'll need later to write real observations.",
+    "adaptUp": "Add categories that require closer looking, like something with a pattern or evidence an animal was here.",
+    "tags": ["nature", "senses", "scavenger-hunt", "collecting", "vocabulary"]
+  },
+  {
+    "id": "unschooling-both-moon-phase-log",
+    "title": "Moon Phase Tracking Calendar",
+    "category": "unschooling",
+    "subject": "Nature Study",
+    "gradeBand": "both",
+    "duration": "5 min nightly, ongoing over a month",
+    "materials": ["blank calendar page or notebook", "pencil", "flashlight"],
+    "description": "Kids step outside each evening to observe and draw the moon's shape, building a full-month record of its phases.",
+    "steps": [
+      "Print or draw a blank calendar grid for the month.",
+      "Each evening, look at the moon (or check if it's visible) and sketch its shape in that day's box.",
+      "Note the time it was spotted and roughly where in the sky.",
+      "After about two weeks, notice the pattern from sliver to full and ask what might come next.",
+      "At month's end, compare the drawn calendar to an online moon phase chart."
+    ],
+    "principle": "Predicting a natural cycle from her own accumulating data — rather than being told the moon has phases — lets a child discover the pattern herself, which is a far stickier kind of knowing than being handed the answer.",
+    "adaptDown": "A 1st grader can simply draw what she sees each night without needing to predict the next phase.",
+    "tags": ["nature", "moon", "astronomy", "tracking", "patterns"]
+  },
+  {
+    "id": "unschooling-both-leaf-and-seed-collection",
+    "title": "Leaf and Seed Collection",
+    "category": "unschooling",
+    "subject": "Nature Study",
+    "gradeBand": "both",
+    "duration": "30 min - ongoing over a season",
+    "materials": ["paper bag or basket for collecting", "heavy books for pressing", "glue stick", "notebook or scrapbook"],
+    "description": "Kids gather different leaves and seeds on walks, press them flat, and build a labeled collection or scrapbook over the fall.",
+    "steps": [
+      "Bring a bag on every walk and gather one of anything interesting — leaves, seed pods, pinecones, acorns.",
+      "Press leaves flat between the pages of a heavy book for about a week.",
+      "Once dry, glue each item into a scrapbook or onto cardstock.",
+      "Try to identify each tree or plant it came from using a guide.",
+      "Add a line about where and when each item was found."
+    ],
+    "principle": "A physical collection built over weeks gives a child ownership over her own body of knowledge — she becomes the expert on her leaves, which feels very different than memorizing a list someone else made.",
+    "tags": ["nature", "collecting", "leaves", "seasons", "scrapbook"]
+  },
+  {
+    "id": "unschooling-both-rainy-day-puddle-walk",
+    "title": "Rainy Day Puddle Walk",
+    "category": "unschooling",
+    "subject": "Nature Study",
+    "gradeBand": "both",
+    "duration": "20-30 min, right after rain",
+    "materials": ["rain boots", "umbrella (optional)", "sticks or leaves for boats", "sidewalk chalk"],
+    "description": "A walk timed for right after rain to explore puddles and drainage, turning a rainy day into a hands-on water cycle lesson.",
+    "steps": [
+      "Head out in boots as soon as it stops raining, or even during a light rain.",
+      "Find puddles and trace with a stick or chalk which way the water is flowing or draining.",
+      "Float a leaf or stick boat and follow it downstream if there's a current.",
+      "Talk about where the water came from and where it might end up.",
+      "Back inside, look at a diagram of the water cycle and connect it to what was just seen."
+    ],
+    "principle": "Abstract science ideas like the water cycle click fastest when a child's own boots just got wet in it — concrete, sensory experience gives real weight to the vocabulary that comes after, instead of the other way around.",
+    "adaptUp": "A 3rd grader can test which surfaces — grass, pavement, mulch — drain water fastest and guess why.",
+    "tags": ["nature", "water", "weather", "water-cycle", "exploration"]
+  },
+  {
+    "id": "unschooling-both-backyard-stargazing",
+    "title": "Backyard Stargazing Night",
+    "category": "unschooling",
+    "subject": "Nature Study",
+    "gradeBand": "both",
+    "duration": "30-45 min, evening",
+    "materials": ["blanket", "flashlight with red cellophane (optional)", "star chart or stargazing app", "hot cocoa (optional)"],
+    "description": "A planned evening lying on a blanket in the yard finding constellations and talking about what's up there.",
+    "steps": [
+      "Pick a clear night and check a stargazing app for what's visible.",
+      "Lay out a blanket and lie back together, letting eyes adjust to the dark for a few minutes.",
+      "Try to find one or two constellations using the app or a chart as a guide.",
+      "Talk about whatever comes up — how far away stars are, what a shooting star is, planets versus stars.",
+      "Keep a running log of constellations found so far, adding to it on future nights."
+    ],
+    "principle": "Wonder is the whole point here — there's no quiz at the end, just a shared experience of scale and mystery that plants questions a child will keep chewing on for years.",
+    "tags": ["nature", "astronomy", "stargazing", "wonder", "evening"]
+  },
+  {
+    "id": "unschooling-3rd-pond-or-creek-study",
+    "title": "Pond or Creek Life Study",
+    "category": "unschooling",
+    "subject": "Nature Study",
+    "gradeBand": "3rd",
+    "duration": "45-60 min per visit",
+    "materials": ["small net or cup", "clear jar", "magnifying glass", "field guide to pond life", "notebook"],
+    "description": "A field trip to a local pond, creek, or drainage ditch to scoop, observe, and identify what's living in the water before releasing it.",
+    "steps": [
+      "Scout a safe, shallow water spot nearby — pond, creek, or even a rain-filled ditch.",
+      "Scoop water gently into a jar with a net or cup and watch what's moving in it.",
+      "Use a magnifying glass to look closely at anything caught — tadpoles, water striders, snails.",
+      "Try to identify what was found using a field guide, then release everything back where it came from.",
+      "Record findings in a notebook, noting the date and water conditions."
+    ],
+    "principle": "A 3rd grader can handle the responsibility of catch-and-release and cross-referencing a field guide independently, turning a fun outing into real naturalist practice — the same close identification work field biologists actually do.",
+    "adaptDown": "A 1st grader can join the scooping and observing while mom reads the field guide aloud.",
+    "tags": ["nature", "pond", "creek", "field-guide", "identification"]
+  },
+  {
+    "id": "unschooling-1st-animal-expert-project",
+    "title": "Become an Animal Expert",
+    "category": "unschooling",
+    "subject": "Project-Based Learning",
+    "gradeBand": "1st",
+    "duration": "3-5 days, 20-30 min sessions",
+    "materials": ["library books about the chosen animal", "poster board or paper", "crayons or markers"],
+    "description": "Pick one animal of high interest and spend a week becoming the family's resident expert on it, ending with a poster and a show-and-tell.",
+    "steps": [
+      "Let her choose any animal she's currently obsessed with, no matter how niche.",
+      "Visit the library together and check out two or three picture or nonfiction books about it.",
+      "Read one book aloud each day, pausing to talk about interesting facts.",
+      "Help her draw the animal and label parts she's learned about — fur, claws, habitat.",
+      "Have her teach the family what she learned at the end of the week, using her poster."
+    ],
+    "principle": "A 1st grader can't yet research independently, but she can absolutely direct the topic and narrate what she's learning — being the one who chose the animal and gets to teach it builds real ownership over knowledge at an age where that's rare.",
+    "adaptUp": "Have her dictate three facts for mom to write as simple captions under her drawings.",
+    "tags": ["animals", "research", "read-aloud", "poster", "teaching"]
+  },
+  {
+    "id": "unschooling-3rd-animal-research-report",
+    "title": "Animal Research Report",
+    "category": "unschooling",
+    "subject": "Project-Based Learning",
+    "gradeBand": "3rd",
+    "duration": "4-6 days, 30-40 min sessions",
+    "materials": ["library books or reputable websites", "notebook or index cards", "folder for organizing notes", "art supplies for a final page"],
+    "description": "An independent multi-day research project on a chosen animal, ending in a short written report or fact page she assembles herself.",
+    "steps": [
+      "Have her pick an animal and write down three questions she wants answered before starting.",
+      "Gather books or approved websites and read or skim for answers to her questions.",
+      "Take notes in her own words on index cards, one fact per card.",
+      "Organize the facts into sections — habitat, diet, behavior, fun facts.",
+      "Assemble a final one-page report or mini-book with her notes and a drawing or printed photo."
+    ],
+    "principle": "Independent research — posing her own questions, then hunting down and organizing answers in her own words — is the core skill behind every research project she'll ever do; letting the topic be entirely her choice means she's practicing the skill without fighting the subject.",
+    "adaptDown": "Skip the index cards and let her tell mom the facts to scribe while she focuses on organizing ideas verbally.",
+    "tags": ["animals", "research", "writing", "independent", "notes"]
+  },
+  {
+    "id": "unschooling-both-mini-documentary",
+    "title": "Make a Mini Documentary",
+    "category": "unschooling",
+    "subject": "Project-Based Learning",
+    "gradeBand": "both",
+    "duration": "2-3 days",
+    "materials": ["phone or tablet camera", "simple video editing app (optional)", "notebook for planning"],
+    "description": "Kids plan, film, and star in a short documentary about a topic they know a lot about — a pet, a hobby, a place in the house.",
+    "steps": [
+      "Ask what she knows enough about to explain to someone else in a video.",
+      "Jot down three or four things she wants to show or say, in order.",
+      "Film short clips — talking to the camera, showing objects, demonstrating something.",
+      "Watch the raw footage together and pick favorite parts, skipping formal editing if it's not fun.",
+      "Host a movie night premiere for the family, complete with popcorn."
+    ],
+    "principle": "Explaining something on camera forces a child to organize her knowledge into a sequence a stranger could follow — it's public speaking, writing, and sequencing practice disguised as play, and the audience of family makes the stakes feel real without being scary.",
+    "adaptUp": "A 3rd grader can add simple titles or narration using a free editing app.",
+    "adaptDown": "A 1st grader can be interviewed on camera by mom instead of filming solo.",
+    "tags": ["media", "filmmaking", "presentation", "technology", "storytelling"]
+  },
+  {
+    "id": "unschooling-both-start-a-collection",
+    "title": "Start and Curate a Collection",
+    "category": "unschooling",
+    "subject": "Project-Based Learning",
+    "gradeBand": "both",
+    "duration": "ongoing, revisit weekly",
+    "materials": ["a shoebox or display case", "whatever is being collected (rocks, shells, bottle caps, stickers, coins)", "labels"],
+    "description": "Kids choose something to collect — rocks, bugs, stamps, buttons, whatever catches their eye — and build organizing and categorizing skills by curating it over time.",
+    "steps": [
+      "Let her choose literally anything to collect based on what she's already drawn to picking up.",
+      "Give the collection a home — a labeled box, shelf, or display case.",
+      "Every so often, sit down together and sort the collection by size, color, or type.",
+      "Encourage her to research one new fact about a category, like what kind of rock that is.",
+      "Let her show off the collection to visitors or siblings and explain her sorting system."
+    ],
+    "principle": "Collecting is a child's natural entry point into classification — the same mental skill behind biology's taxonomy or a librarian's catalog — and because she invented her own sorting rules, the logic actually belongs to her.",
+    "tags": ["collecting", "sorting", "classification", "curiosity", "ownership"]
+  },
+  {
+    "id": "unschooling-3rd-kid-business-venture",
+    "title": "Start a Tiny Kid Business",
+    "category": "unschooling",
+    "subject": "Project-Based Learning",
+    "gradeBand": "3rd",
+    "duration": "1-2 weeks to plan and run",
+    "materials": ["supplies for the product or service (lemonade stand, craft materials, etc.)", "cash box", "notebook for tracking money"],
+    "description": "Plan, price, and run a small kid-run venture — a lemonade stand, a craft sale, a dog-walking service — handling real money and real customers.",
+    "steps": [
+      "Brainstorm what she could sell or offer that she'd actually enjoy doing.",
+      "Figure out the cost of supplies and set a price that covers them plus a bit of profit.",
+      "Make simple signs or advertise to neighbors and family.",
+      "Run the venture for an afternoon or over a weekend, handling the money herself.",
+      "Afterward, count earnings, subtract costs, and talk about what she'd change next time."
+    ],
+    "principle": "Running even a tiny business makes math urgent and real — profit, change-making, and pricing stop being worksheet abstractions the moment her own money is on the line, and a 3rd grader has the number sense to handle it with light adult backup.",
+    "adaptDown": "A 1st grader can be the helper, handling one job like taking money while mom manages pricing.",
+    "tags": ["entrepreneurship", "math", "money", "real-world", "planning"]
+  },
+  {
+    "id": "unschooling-both-cook-a-dish-from-another-culture",
+    "title": "Cook a Dish From Another Culture",
+    "category": "unschooling",
+    "subject": "Project-Based Learning",
+    "gradeBand": "both",
+    "duration": "1-2 hours",
+    "materials": ["a recipe", "ingredients", "kitchen tools", "an atlas or globe (optional)"],
+    "description": "Pick a country or culture of interest and cook a traditional dish together, locating the country on a map before getting started.",
+    "steps": [
+      "Ask what part of the world she's curious about — maybe tied to a book, movie, or family heritage.",
+      "Find the country on a map or globe and talk about its climate or geography.",
+      "Choose a simple traditional recipe and read through it together first.",
+      "Measure, chop, and cook together, letting her do as much hands-on work as is safe.",
+      "Eat the finished dish together and talk about what surprised her about the flavors."
+    ],
+    "principle": "Cooking connects geography, math, and culture in one sitting, with an edible reward at the end that makes the learning impossible to forget — few lessons are this multi-sensory.",
+    "adaptUp": "A 3rd grader can research why that dish is traditional in that region and what ingredients are native there.",
+    "tags": ["cooking", "culture", "geography", "measuring", "hands-on"]
+  },
+  {
+    "id": "unschooling-3rd-stop-motion-movie",
+    "title": "Stop Motion Animation Movie",
+    "category": "unschooling",
+    "subject": "Project-Based Learning",
+    "gradeBand": "3rd",
+    "duration": "3-4 days, 30-45 min sessions",
+    "materials": ["tablet or phone with a stop-motion app", "LEGO or clay figures", "simple set pieces"],
+    "description": "A multi-day project writing, filming frame-by-frame, and assembling a short stop-motion movie using toys or clay figures.",
+    "steps": [
+      "Sketch out a simple story with a beginning, middle, and end — keep it short.",
+      "Build a small set using toys, clay figures, or drawn backgrounds.",
+      "Use a stop-motion app to take dozens of small still photos, moving figures slightly between each shot.",
+      "Play back the clip and adjust pacing if it moves too fast or slow.",
+      "Add sound effects or voiceover if the app allows, then screen it for the family."
+    ],
+    "principle": "Stop motion demands that a child hold an entire story in mind while executing it one tiny frame at a time — a rare, concrete way to feel how patience and sequencing pay off, since the payoff is delayed and requires real follow-through.",
+    "adaptDown": "A 1st grader can co-direct by choosing what the figures do next while an older sibling handles the camera.",
+    "tags": ["animation", "filmmaking", "technology", "storytelling", "patience"]
+  },
+  {
+    "id": "unschooling-1st-puppet-show-story",
+    "title": "Write and Perform a Puppet Show",
+    "category": "unschooling",
+    "subject": "Project-Based Learning",
+    "gradeBand": "1st",
+    "duration": "2-3 days",
+    "materials": ["sock or paper bag puppets", "markers", "a cardboard box for a stage (optional)"],
+    "description": "Make simple puppets, invent a story together, and perform the finished show for the family.",
+    "steps": [
+      "Make a couple of puppets from socks, paper bags, or paper plates.",
+      "Ask her to decide who the puppets are and what happens to them.",
+      "Act out the story together a few times, changing it as new ideas come up.",
+      "Build a simple stage from a box or draped blanket.",
+      "Perform the finished show for family or a stuffed-animal audience."
+    ],
+    "principle": "Inventing and retelling a story out loud — well before she can write one down fluently — builds the narrative structure of character, problem, and ending that written storytelling later depends on.",
+    "adaptUp": "Add a written script or program listing the cast of puppets.",
+    "tags": ["puppets", "storytelling", "performance", "creativity"]
+  },
+  {
+    "id": "unschooling-both-family-museum-exhibit",
+    "title": "Build a Family Museum Exhibit",
+    "category": "unschooling",
+    "subject": "Project-Based Learning",
+    "gradeBand": "both",
+    "duration": "2-3 days",
+    "materials": ["a shelf or table", "index cards for labels", "found or collected objects", "markers"],
+    "description": "Kids curate a mini museum exhibit at home around a topic they love, complete with labeled objects and a tour for visitors.",
+    "steps": [
+      "Pick a topic she has objects or knowledge for — rocks, shells, dinosaurs, a themed toy collection.",
+      "Gather the artifacts and arrange them on a shelf or table.",
+      "Write a label card for each item explaining what it is and why it's included.",
+      "Practice giving a short tour explaining each object, first to a stuffed animal audience.",
+      "Invite family, or a video call with grandparents, to tour the finished exhibit."
+    ],
+    "principle": "Curating and explaining an exhibit forces a child to decide what's worth showing and how to explain it clearly to someone who doesn't already know — the same skill a museum curator or a teacher uses, practiced at home scale.",
+    "adaptDown": "A 1st grader can dictate the labels for mom to write while she arranges the objects.",
+    "tags": ["curation", "presentation", "collecting", "teaching", "display"]
+  },
+  {
+    "id": "unschooling-3rd-invent-a-solution",
+    "title": "Invent a Solution to a Real Problem",
+    "category": "unschooling",
+    "subject": "Project-Based Learning",
+    "gradeBand": "3rd",
+    "duration": "3-5 days",
+    "materials": ["household recyclables", "tape", "glue", "craft supplies", "notebook for sketches"],
+    "description": "Identify an actual annoying problem around the house and design, build, and test an invention to solve it.",
+    "steps": [
+      "Ask what's annoying or hard about daily life that she'd like to fix.",
+      "Sketch two or three possible inventions before picking one to build.",
+      "Build a working, or pretend-working, prototype from recyclables and craft supplies.",
+      "Test it and note what works and what doesn't.",
+      "Redesign at least once based on the test, then present the final version to the family."
+    ],
+    "principle": "Real invention lives in the redesign step — letting the first prototype fail and requiring a second attempt teaches that engineering is iterative, not a one-shot art project, which is a genuinely different mindset than most craft time builds.",
+    "adaptDown": "A 1st grader can invent a solution using pure imagination and drawing, without needing a working prototype.",
+    "tags": ["invention", "engineering", "problem-solving", "prototyping", "design"]
+  },
+  {
+    "id": "unschooling-both-strewing-invitation-basket",
+    "title": "The Invitation Basket",
+    "category": "unschooling",
+    "subject": "Open Exploration",
+    "gradeBand": "both",
+    "duration": "passive, ongoing",
+    "materials": ["a rotating basket or tray", "one or two intriguing objects (a fossil, a prism, a foreign coin, a strange kitchen gadget, an open library book)"],
+    "description": "Leave a basket or tray with one or two intriguing objects out where kids will stumble on it, with no instructions or expectations attached.",
+    "steps": [
+      "Pick one or two objects connected to something you suspect might interest them — no announcement needed.",
+      "Set the basket somewhere they'll naturally walk by, like the kitchen table or reading nook.",
+      "Say nothing and let them discover it in their own time.",
+      "If they engage, follow their questions rather than steering toward a lesson.",
+      "Rotate the contents every week or two, swapping in something new."
+    ],
+    "principle": "An invitation with zero expectation removes the pressure that turns curiosity into a chore — kids who discover something themselves engage far more deeply than kids who are told to look at it, because the choice to investigate was entirely theirs.",
+    "tags": ["strewing", "invitation", "curiosity", "open-ended", "independence"]
+  },
+  {
+    "id": "unschooling-both-loose-parts-tinkering-table",
+    "title": "Loose Parts Tinkering Table",
+    "category": "unschooling",
+    "subject": "Open Exploration",
+    "gradeBand": "both",
+    "duration": "open-ended, ongoing",
+    "materials": ["bin of odds and ends (bottle caps, corks, wire, buttons, gears, magnets, wood scraps)", "a dedicated table or tray"],
+    "description": "A standing table stocked with open-ended loose parts that kids can build, sort, or invent with anytime, no set project required.",
+    "steps": [
+      "Gather an interesting mix of small objects with no single right use.",
+      "Set them out on a dedicated table or tray that's always available.",
+      "Refresh or add new odd items every so often to keep it interesting.",
+      "When she builds something, ask what it is or does rather than correcting it.",
+      "Let creations stay up for a day or two before it gets reset for the next round."
+    ],
+    "principle": "Open-ended materials with no instructions require a child to generate her own ideas rather than follow someone else's — that generative habit is the foundation of creative and engineering thinking, and it only develops when there's no correct answer to find.",
+    "adaptDown": "For a 1st grader, keep pieces larger and less choke-hazard-prone, focused on stacking and sorting.",
+    "tags": ["loose-parts", "tinkering", "open-ended", "building", "montessori"]
+  },
+  {
+    "id": "unschooling-both-family-question-jar",
+    "title": "The Family Question Jar",
+    "category": "unschooling",
+    "subject": "Open Exploration",
+    "gradeBand": "both",
+    "duration": "5-10 min, whenever a question comes up",
+    "materials": ["a jar", "slips of paper", "pen"],
+    "description": "Any time a why or how question comes up that can't be answered on the spot, it gets written down and dropped in a jar to research together later.",
+    "steps": [
+      "Keep a jar and slips of paper somewhere handy, like the kitchen counter.",
+      "When an unanswerable question comes up in daily life, jot it down together and drop it in.",
+      "Once a week, pull one or two slips out and spend ten minutes hunting down the answer together.",
+      "Use books, videos, or a trusted website — whatever fits the question.",
+      "Let her pick which slip to pull, so the direction stays hers to choose."
+    ],
+    "principle": "Capturing a spontaneous question instead of brushing it off tells a child her curiosity is worth taking seriously, and revisiting it later — rather than answering instantly — models that real answers sometimes take a little digging to find.",
+    "tags": ["curiosity", "questions", "research", "routine", "wonder"]
+  },
+  {
+    "id": "unschooling-both-map-and-atlas-exploration",
+    "title": "Where in the World Exploration",
+    "category": "unschooling",
+    "subject": "Open Exploration",
+    "gradeBand": "both",
+    "duration": "15-20 min, repeatable",
+    "materials": ["world map or atlas", "sticky notes or push pins"],
+    "description": "Whenever a place comes up in a book, show, or conversation, find it together on a map and mark it, slowly building a pinned map of everywhere curiosity has taken the family.",
+    "steps": [
+      "Hang a world map somewhere visible, like a hallway or playroom wall.",
+      "Whenever a country or city comes up in conversation, a book, or a show, go find it together.",
+      "Mark it with a sticky note or pin and jot down why it got marked.",
+      "Every so often, look at the pattern of pins and ask what connects them.",
+      "Let her pick a marked place to learn one more fact about."
+    ],
+    "principle": "Geography sticks best when it's anchored to something a child already cares about — a marked map turns abstract place names into a personal record of her own curiosity trail, which she'll remember far longer than a memorized list of capitals.",
+    "tags": ["geography", "maps", "curiosity", "tracking", "world"]
+  },
+  {
+    "id": "unschooling-1st-sensory-bin-exploration",
+    "title": "Themed Sensory Bin",
+    "category": "unschooling",
+    "subject": "Open Exploration",
+    "gradeBand": "1st",
+    "duration": "20-30 min, repeatable",
+    "materials": ["large bin", "filler (dried rice, beans, or sand)", "small toys or objects matching a theme", "scoops, cups, and tongs"],
+    "description": "A bin filled with rice, beans, or sand and small hidden objects to scoop, sort, and dig through, refreshed with a new theme every so often.",
+    "steps": [
+      "Fill a bin with a base filler like dry rice or beans.",
+      "Hide small objects tied to a current interest — dinosaurs, ocean animals, letters, numbers.",
+      "Add scoops, cups, and tongs for digging and transferring.",
+      "Let her dig, sort, and play with no set goal beyond exploring the bin.",
+      "Swap the filler and objects for a new theme every couple of weeks."
+    ],
+    "principle": "For a younger child, sensory play builds fine motor control and focus through repetition that feels like play rather than practice — the scooping and sorting motion is quietly rehearsing the same hand skills she'll later use for writing.",
+    "adaptUp": "Add a hunt-and-count challenge, like finding all ten hidden numbers in order.",
+    "tags": ["sensory", "fine-motor", "sorting", "montessori", "play"]
+  },
+  {
+    "id": "unschooling-3rd-rabbit-trail-research-hour",
+    "title": "Rabbit Trail Research Hour",
+    "category": "unschooling",
+    "subject": "Open Exploration",
+    "gradeBand": "3rd",
+    "duration": "45-60 min, weekly",
+    "materials": ["library books", "encyclopedia or trusted kid-safe website", "notebook"],
+    "description": "A dedicated weekly hour where she picks literally any topic that's caught her attention that week and dives as deep as she wants, with no assignment attached.",
+    "steps": [
+      "At the start of the week, ask what she's been wondering about lately.",
+      "Set aside a regular hour to chase it — library visit, book, or approved website.",
+      "Let one fact lead to the next, even if it wanders far from the original topic.",
+      "Jot down anything especially interesting in a running notebook.",
+      "At the end, let her share one favorite thing she learned, in her own words."
+    ],
+    "principle": "Protecting real time for a child to wander through her own questions, with no product required at the end, signals that curiosity itself is valuable, not just curiosity that produces a grade or a poster — that trust is what keeps a love of learning alive.",
+    "adaptDown": "A 1st grader can do a shorter version with mom reading and following the trail together.",
+    "tags": ["research", "curiosity", "independence", "wandering", "routine"]
+  },
+  {
+    "id": "unschooling-both-kitchen-science-drawer",
+    "title": "The Kitchen Science Drawer",
+    "category": "unschooling",
+    "subject": "Open Exploration",
+    "gradeBand": "both",
+    "duration": "15-30 min, repeatable",
+    "materials": ["baking soda", "vinegar", "food coloring", "droppers", "small containers", "cornstarch"],
+    "description": "A stocked drawer of safe kitchen science ingredients kids can pull out anytime to mix, fizz, and experiment with on their own terms.",
+    "steps": [
+      "Stock a low drawer with baking soda, vinegar, droppers, food coloring, and small cups.",
+      "Let her know the drawer is hers to experiment with whenever she wants, within basic ground rules.",
+      "Resist giving instructions — let her mix and observe what happens on her own.",
+      "If she asks why something fizzed or changed color, explore the answer together afterward.",
+      "Restock ingredients as they run low so the drawer stays available."
+    ],
+    "principle": "Giving a child unsupervised access to safe real ingredients, rather than a pre-scripted experiment kit, lets her run her own trial and error, which is closer to how actual scientific curiosity works than any step-by-step recipe.",
+    "adaptUp": "Add citric acid or oil and water for more complex reactions to investigate.",
+    "tags": ["science", "chemistry", "experimenting", "independence", "kitchen"]
+  },
+  {
+    "id": "unschooling-both-open-art-invitation",
+    "title": "Open-Ended Art Invitation",
+    "category": "unschooling",
+    "subject": "Open Exploration",
+    "gradeBand": "both",
+    "duration": "20-40 min, repeatable",
+    "materials": ["rotating art supplies (watercolor, clay, collage scraps, chalk pastels)", "a dedicated art space"],
+    "description": "A standing, always-available art space stocked with a rotating supply so kids can create whatever they want, whenever the mood strikes, without a prompt or a project to finish.",
+    "steps": [
+      "Set up a spot — a table or easel — that's always ready to use with minimal setup.",
+      "Stock two or three types of supplies at a time, like watercolor and oil pastels, rather than everything at once.",
+      "Let creations happen with zero assigned topic or outcome.",
+      "Display finished pieces somewhere visible for a few days before rotating them out.",
+      "Swap in a new medium every couple of weeks to keep the space fresh."
+    ],
+    "principle": "Art without an assigned subject lets a child practice decision-making from a blank page — what to make, how to make it — which is a different and arguably more valuable skill than following a craft template step by step.",
+    "tags": ["art", "creativity", "open-ended", "self-expression", "materials"]
+  }
+]

@@ -1,0 +1,963 @@
+[
+  {
+    "id": "core-1st-math-golden-beads-place-value",
+    "title": "Golden Beads: Building Place Value",
+    "category": "core-academics",
+    "subject": "Math",
+    "gradeBand": "1st",
+    "duration": "30-40 min",
+    "materials": [
+      "Golden bead material (unit beads, ten-bars, hundred-squares, thousand-cube) or DIY equivalent: beans for units, bundles of 10 popsicle sticks for tens, paper hundred-flats, a shoebox for a thousand-cube",
+      "small trays",
+      "number cards (unit/ten/hundred/thousand in green/blue/red/green)"
+    ],
+    "description": "Child builds concrete quantities of units, tens, hundreds, and thousands with golden bead material, physically feeling how ten of one unit becomes the next place value.",
+    "steps": [
+      "Lay out unit beads, ten-bars, hundred-squares, and the thousand-cube; name each quantity together.",
+      "Ask the child to count out a specific quantity (e.g., 3 hundreds, 2 tens, 4 units) and build it on a tray.",
+      "Introduce matching number cards and lay them under the beads, then stack the cards to show how the number is formed.",
+      "Play a 'bank game' where mom calls out numbers for the child to fetch from a bead bank.",
+      "Extend to simple addition by combining two quantities and exchanging ten units for a ten-bar when needed."
+    ],
+    "principle": "Montessori math starts with the concrete and moves toward the abstract; physically handling ten units becoming a ten-bar builds authentic number sense and place value understanding, rather than memorizing that '10 ones = 1 ten' as a rule to recite.",
+    "adaptUp": "Move to the stamp game, where the same exchanging happens with same-sized tiles instead of differently-sized beads, requiring more abstraction.",
+    "tags": ["place-value", "concrete-to-abstract", "montessori-math", "decimal-system", "hands-on"]
+  },
+  {
+    "id": "core-1st-math-addition-strip-board",
+    "title": "Addition Strip Board for Number Facts",
+    "category": "core-academics",
+    "subject": "Math",
+    "gradeBand": "1st",
+    "duration": "20-30 min",
+    "materials": [
+      "addition strip board (or DIY: two 1-10 number strip rows in different colors made from cardstock)",
+      "control chart of addition facts",
+      "counters or small tiles"
+    ],
+    "description": "Child uses colored number strips to build and solve addition equations, seeing sums as a visual and physical progression along a number line.",
+    "steps": [
+      "Line up red strips 1-9 with a blue strip on top; show how placing a red strip after a blue one shows 'blue number plus red number.'",
+      "Have the child pick two strips, lay them end to end, and count the total squares to find the sum.",
+      "Record the equation on paper as the child solves several combinations.",
+      "Introduce the control chart so the child can self-check answers.",
+      "Circle any facts that come up often and revisit them the next day to build fluency."
+    ],
+    "principle": "Presenting addition as physical distance along strips lets the child see and feel quantity rather than just memorize digits, which grounds fact fluency in real understanding of what addition means.",
+    "adaptDown": "Skip recording equations on paper and just build and count strips aloud together.",
+    "tags": ["addition", "number-sense", "montessori-math", "fact-fluency", "concrete-to-abstract"]
+  },
+  {
+    "id": "core-1st-math-bead-chains-skip-counting",
+    "title": "Bead Chains: Skip Counting in Motion",
+    "category": "core-academics",
+    "subject": "Math",
+    "gradeBand": "1st",
+    "duration": "20-25 min",
+    "materials": [
+      "short bead chains (squares) for numbers 1-10, such as the 5-chain and 10-chain, or DIY pony beads strung in groups of 5 and 10",
+      "small number tags or arrows",
+      "a rug or long hallway"
+    ],
+    "description": "Child lays out a long chain of beads grouped by fives or tens and walks along it placing number tags at every group, turning skip counting into a full-body, visual activity.",
+    "steps": [
+      "Lay the 5-chain (five bars of 5 beads) out straight on the floor.",
+      "Have the child count each group of 5 beads aloud, placing a number tag (5, 10, 15...) after each group.",
+      "Walk along the chain saying the numbers aloud while touching each tag.",
+      "Repeat with the 10-chain, noticing the pattern of the tens.",
+      "Talk about where skip counting shows up in real life, like counting nickels or counting shoes and socks by twos."
+    ],
+    "principle": "Movement paired with visual, spatial number patterns embeds skip counting in the body and eye rather than as rote recitation, laying groundwork for later multiplication.",
+    "adaptUp": "Move to the longer 100-chain to skip count by 5s or 10s all the way to 100 and check the pattern against a hundred board.",
+    "tags": ["skip-counting", "bead-chains", "montessori-math", "number-patterns", "movement"]
+  },
+  {
+    "id": "core-1st-math-teen-board-place-value",
+    "title": "Teen Board: Beyond Ten",
+    "category": "core-academics",
+    "subject": "Math",
+    "gradeBand": "1st",
+    "duration": "20 min",
+    "materials": [
+      "teen board (two wooden boards with slots for 1-9 tiles next to a printed '10') or DIY index cards with 10 pre-written and loose 1-9 cards",
+      "unit bead bars 1-9"
+    ],
+    "description": "Child builds the numbers 11-19 by combining a fixed 'ten' card with sliding unit cards, connecting the spoken irregular teen words to what's actually being built: ten and one more, ten and two more.",
+    "steps": [
+      "Show the printed '10' tile and explain it stands for one full ten.",
+      "Slide a '1' tile next to it to form '11,' saying the number together while laying beads on top to show the quantity.",
+      "Continue through 12-19, having the child place beads to match the quantity each time.",
+      "Mix up the order and ask the child to build a number you call out.",
+      "Connect the pattern to twenty by introducing the tens board next session."
+    ],
+    "principle": "English teen-number names are linguistically irregular, so building the actual quantity alongside the symbol prevents rote memorization and lets the child see that 'seventeen' really is ten and seven more.",
+    "adaptDown": "Use just beads and skip the number tiles, focusing only on building and naming quantities 11-15 first.",
+    "tags": ["place-value", "teen-numbers", "montessori-math", "number-sense", "concrete-to-abstract"]
+  },
+  {
+    "id": "core-1st-math-cooking-measurement",
+    "title": "Kitchen Math: Measuring a Real Recipe",
+    "category": "core-academics",
+    "subject": "Math",
+    "gradeBand": "1st",
+    "duration": "30-45 min",
+    "materials": [
+      "a simple recipe (pancakes, muffins, or trail mix)",
+      "measuring cups and spoons",
+      "mixing bowls",
+      "paper to jot the recipe"
+    ],
+    "description": "Child helps measure and adjust a real recipe, practicing counting, fractions of a cup, and one-to-one correspondence through an activity with a delicious, motivating outcome.",
+    "steps": [
+      "Read the recipe together and gather all the measuring tools.",
+      "Let the child measure each ingredient, naming the fraction on the cup (1/2, 1/3, whole).",
+      "Ask what would happen with double the guests, and talk through doubling a couple of the simplest amounts together.",
+      "Bake or mix, then count out servings to family members.",
+      "Write the recipe together afterward as a simple recipe card, including the measurements used."
+    ],
+    "principle": "Unschooling math trusts that real, purposeful contexts like cooking build genuine number sense and fraction familiarity far more durably than an abstract worksheet, because the child sees the immediate real-world consequence of the numbers.",
+    "adaptUp": "Have the child actually calculate doubling or halving each ingredient amount independently, including simple fractions like 3/4 cup.",
+    "tags": ["real-world-math", "fractions", "measurement", "unschooling", "practical-life"]
+  },
+  {
+    "id": "core-3rd-math-stamp-game-dynamic-operations",
+    "title": "Stamp Game: Dynamic Addition and Subtraction",
+    "category": "core-academics",
+    "subject": "Math",
+    "gradeBand": "3rd",
+    "duration": "30-40 min",
+    "materials": [
+      "stamp game box with green (1), blue (10), red (100), and green (1000) tiles, or DIY same-sized colored cardstock squares labeled 1/10/100/1000",
+      "paper for recording equations",
+      "small trays"
+    ],
+    "description": "Child solves multi-digit addition and subtraction problems by laying out same-sized tiles representing units, tens, hundreds, and thousands, physically exchanging ten of one tile for one of the next when regrouping is needed.",
+    "steps": [
+      "Write a multi-digit addition problem (e.g., 246 + 178) and have the child build each number in tiles on separate trays.",
+      "Combine the two trays, counting each column starting with units.",
+      "When ten or more units appear, exchange ten unit tiles for one ten tile, making the 'carrying' moment visible.",
+      "Continue through tens, hundreds, and thousands, recording the final answer.",
+      "Repeat with a subtraction problem, this time breaking a ten tile into ten units when borrowing is needed."
+    ],
+    "principle": "Because stamp game tiles are all the same size regardless of value, the child must rely on the printed label and color rather than physical size, marking the bridge from the golden beads' full concreteness toward true abstract place-value reasoning.",
+    "adaptDown": "Stay with two-digit numbers and only addition until exchanging feels automatic before introducing subtraction and borrowing.",
+    "tags": ["place-value", "regrouping", "montessori-math", "addition", "subtraction", "concrete-to-abstract"]
+  },
+  {
+    "id": "core-3rd-math-multiplication-checkerboard",
+    "title": "Multiplication Checkerboard",
+    "category": "core-academics",
+    "subject": "Math",
+    "gradeBand": "3rd",
+    "duration": "30-40 min",
+    "materials": [
+      "Montessori multiplication checkerboard with colored place-value columns, or DIY grid drawn on paper with colored columns labeled 1s/10s/100s",
+      "bead bars (1-9) in corresponding colors, or small counters/beans standing in as beads",
+      "number cards for the multiplier"
+    ],
+    "description": "Child multiplies large numbers by laying colored bead bars in checkerboard columns representing place value, then sliding diagonal results down and adding them, seeing multiplication as repeated grouped addition across place values.",
+    "steps": [
+      "Set the multiplicand's digits along the bottom of the board using number cards, one digit per colored column.",
+      "Place bead bars matching each digit's value in every row for however many times the multiplier calls for.",
+      "Count the bead bars in each column, exchanging tens as needed just like the stamp game.",
+      "Slide results diagonally down to the collection area and add each place-value column.",
+      "Record the final product and compare it to solving the same problem with the standard written algorithm."
+    ],
+    "principle": "The checkerboard makes the distributive property of multiplication visible and tactile, so the standard written algorithm taught later isn't a mystery trick but a shorthand for something the child has already done with their hands.",
+    "adaptDown": "Start with a one-digit multiplier against a two-digit multiplicand before working up to larger multi-digit multiplication.",
+    "tags": ["multiplication", "place-value", "montessori-math", "checkerboard", "concrete-to-abstract"]
+  },
+  {
+    "id": "core-3rd-math-fraction-circles",
+    "title": "Fraction Circles: Naming the Parts of a Whole",
+    "category": "core-academics",
+    "subject": "Math",
+    "gradeBand": "3rd",
+    "duration": "25-35 min",
+    "materials": [
+      "Montessori fraction insets/circles (whole, halves, thirds, fourths, up through tenths), or DIY paper circles cut into equal fractional pieces",
+      "fraction labels",
+      "an apple or pizza-style prop for a real-object connection"
+    ],
+    "description": "Child handles circular insets divided into equal fractional pieces, comparing sizes, naming fractions, and physically combining pieces to find equivalent fractions.",
+    "steps": [
+      "Lay out the whole circle next to the halves, thirds, and fourths pieces and compare sizes by placing pieces on top of one another.",
+      "Practice naming each piece (one-half, one-third) and matching it to its written fraction label.",
+      "Ask the child to find two pieces that combine to equal the whole, and others that combine to equal one-half.",
+      "Order several fractions from smallest to largest by physically comparing piece sizes.",
+      "Connect to real life by cutting an actual fruit or pretend pizza into matching fractional pieces."
+    ],
+    "principle": "Handling physical fraction pieces before working with fraction notation lets the child build an intuitive sense of relative size and equivalence, so that written fractions later represent something they've already felt rather than an abstract rule.",
+    "adaptUp": "Introduce simple fraction addition with same denominators using the pieces, then check the answer against the fraction label.",
+    "tags": ["fractions", "montessori-math", "equivalence", "concrete-to-abstract", "hands-on"]
+  },
+  {
+    "id": "core-3rd-math-division-racks-tubes",
+    "title": "Division with Racks and Tubes",
+    "category": "core-academics",
+    "subject": "Math",
+    "gradeBand": "3rd",
+    "duration": "30-40 min",
+    "materials": [
+      "Montessori racks and tubes division material or test-tube division set, or DIY labeled cups standing in for the divisor",
+      "bead bars or beans to distribute",
+      "recording paper"
+    ],
+    "description": "Child physically distributes a quantity of beads equally among a set number of tubes, discovering division as fair sharing and uncovering the concept of remainders.",
+    "steps": [
+      "Set up the number of tubes matching the divisor (e.g., 4 tubes for dividing by 4).",
+      "Count out the total quantity, the dividend, in unit beads or bead bars.",
+      "Distribute the quantity one unit at a time evenly across the tubes, just like dealing cards.",
+      "Count what ended up in one tube to find the quotient, and notice any beads left over as the remainder.",
+      "Record the division equation with quotient and remainder, then try a second problem with a different divisor."
+    ],
+    "principle": "Framing division as physically fair-sharing a quantity mirrors how children already understand sharing snacks or toys, so the abstract algorithm later maps onto lived experience rather than a memorized procedure.",
+    "adaptDown": "Use small dividend numbers under 20 with a divisor of 2 or 3 so remainders and even splits are easy to see.",
+    "tags": ["division", "montessori-math", "remainders", "fair-sharing", "concrete-to-abstract"]
+  },
+  {
+    "id": "core-3rd-math-real-world-budgeting-project",
+    "title": "Real Budget: Planning a Family Outing",
+    "category": "core-academics",
+    "subject": "Math",
+    "gradeBand": "3rd",
+    "duration": "40-60 min",
+    "materials": [
+      "paper and pencil",
+      "calculator for checking (optional)",
+      "real prices from a store website, menu, or flyer",
+      "a set budget amount"
+    ],
+    "description": "Child plans a real outing, such as a picnic, small shopping trip, or party, within a set budget, adding costs, comparing options, and making trade-off decisions with real numbers.",
+    "steps": [
+      "Set a total budget together and pick a real goal, like snacks for a hike or supplies for a craft.",
+      "Look up or list real prices for each item needed.",
+      "Add up the running total as items are chosen, watching if the budget allows for extras.",
+      "If over budget, decide together what to cut or substitute, discussing cost comparisons.",
+      "Finalize the plan and, if possible, follow through on the actual outing using the child's math."
+    ],
+    "principle": "Unschooling math thrives on authentic stakes; planning with a real budget requires genuine multi-digit addition, comparison, and estimation, and the child sees their math produce a real, motivating outcome rather than a graded exercise.",
+    "adaptDown": "Lower the budget and the number of items to keep the totals to two-digit numbers.",
+    "tags": ["real-world-math", "budgeting", "addition", "unschooling", "project-based"]
+  },
+  {
+    "id": "core-1st-reading-sandpaper-letters-phonics",
+    "title": "Sandpaper Letters: Feeling the Sounds",
+    "category": "core-academics",
+    "subject": "Reading & Writing",
+    "gradeBand": "1st",
+    "duration": "15-20 min",
+    "materials": [
+      "sandpaper letters (lowercase, print or cursive), or DIY textured letters made with glue and sand or fabric on cardstock",
+      "a small basket for a few letters at a time"
+    ],
+    "description": "Child traces the shape of a letter with two fingers while saying its sound, linking the muscle memory of handwriting directly to phonetic sound before ever being asked to write independently.",
+    "steps": [
+      "Choose 2-3 letters the child doesn't fully know yet.",
+      "Model tracing the letter with two fingers in the direction of writing, saying its sound clearly, not its name.",
+      "Have the child trace it themselves, repeating the sound aloud.",
+      "Play a simple game: say a sound and have the child find and trace the matching letter.",
+      "Look around the room together for objects starting with that sound."
+    ],
+    "principle": "Isolating the sound from the letter name, and pairing it with a physical tracing motion, builds the sound-symbol connection and pre-writing muscle memory simultaneously, two skills usually taught separately in traditional phonics worksheets.",
+    "adaptDown": "Work with just one letter per session and focus purely on the tracing motion without the object-finding game.",
+    "tags": ["phonics", "sandpaper-letters", "montessori-language", "tactile", "letter-sounds"]
+  },
+  {
+    "id": "core-1st-reading-moveable-alphabet-word-building",
+    "title": "Moveable Alphabet: Building Words by Sound",
+    "category": "core-academics",
+    "subject": "Reading & Writing",
+    "gradeBand": "1st",
+    "duration": "20-30 min",
+    "materials": [
+      "moveable alphabet (wooden or magnetic letters, vowels and consonants in different colors if possible)",
+      "small objects or picture cards for simple 3-letter words (cat, sun, mat)"
+    ],
+    "description": "Child sounds out a word slowly and builds it letter by letter with movable letters, spelling and encoding words before their hand is necessarily ready to form letters fluently on paper.",
+    "steps": [
+      "Show a small object or picture card and say its name slowly, stretching out each sound.",
+      "Have the child pick out and place letters to match each sound they hear, left to right.",
+      "Read the built word back together, sliding a finger under each letter.",
+      "Repeat with a few more words, gradually increasing to four-letter words as confidence grows.",
+      "Let the child 'write' a whole silly sentence with the loose letters if interested."
+    ],
+    "principle": "Because building words with loose letters requires only recognizing and placing letters rather than the fine motor control of handwriting, children can compose real words and sentences well before their hand strength catches up, decoupling the mechanics of writing from the thinking of spelling.",
+    "adaptUp": "Move toward writing the words down by hand afterward, using the built word as a model to copy.",
+    "tags": ["moveable-alphabet", "spelling", "montessori-language", "encoding", "phonics"]
+  },
+  {
+    "id": "core-1st-reading-object-box-three-period-lesson",
+    "title": "Object Box and the Three-Period Lesson",
+    "category": "core-academics",
+    "subject": "Reading & Writing",
+    "gradeBand": "1st",
+    "duration": "15-20 min",
+    "materials": [
+      "small basket of 3-5 miniature objects or picture cards matching new vocabulary or CVC words",
+      "index cards with the matching words written out"
+    ],
+    "description": "Child learns and locks in new vocabulary or sight words using the classic Montessori three-period lesson: naming, recognizing, and finally recalling independently.",
+    "steps": [
+      "Period 1, naming: show each object one at a time and say its name clearly, such as 'This is a pin.'",
+      "Period 2, recognizing: ask the child to point to or hand you each object by name, such as 'Show me the pin.'",
+      "Continue period 2 by mixing up the objects and repeating until responses are confident and quick.",
+      "Period 3, recalling: point to an object and ask 'What is this?' and let the child answer independently.",
+      "Match the written word cards to each object once the vocabulary is solid."
+    ],
+    "principle": "The three-period lesson moves deliberately from receptive recognition to active recall, which respects how the brain actually consolidates new vocabulary and prevents the common mistake of testing recall before it has been built.",
+    "adaptDown": "Use just 2-3 objects at a time and skip straight to matching real objects rather than introducing the written word cards.",
+    "tags": ["vocabulary", "three-period-lesson", "montessori-language", "sight-words", "phonics"]
+  },
+  {
+    "id": "core-1st-reading-decodable-readers-real-books",
+    "title": "Reading Real, Simple Books Aloud Together",
+    "category": "core-academics",
+    "subject": "Reading & Writing",
+    "gradeBand": "1st",
+    "duration": "15-20 min",
+    "materials": [
+      "a stack of short, engaging decodable or early-reader books chosen by the child's interest (animals, trucks, silly stories)",
+      "a comfortable reading spot"
+    ],
+    "description": "Child reads a short, appropriately leveled real book aloud, not a worksheet passage, practicing decoding within a story that's actually interesting, then talks about what happened.",
+    "steps": [
+      "Let the child pick a book from a small curated stack of interesting, appropriately leveled titles.",
+      "Read the title and cover together and predict what it might be about.",
+      "Have the child read aloud, sounding out unfamiliar words, jumping in to help only when they're truly stuck.",
+      "Pause partway to ask what's happening and what they think will happen next.",
+      "Afterward, ask the child to tell back the story in their own words."
+    ],
+    "principle": "Letting children choose real, engaging books rather than assigned worksheet passages keeps reading tied to genuine interest and story, and the narration step builds comprehension far more authentically than comprehension-quiz worksheets.",
+    "adaptUp": "Introduce a short chapter book to read a chapter per day, building reading stamina beyond single picture books.",
+    "tags": ["reading-fluency", "living-books", "narration", "early-reader", "interest-led"]
+  },
+  {
+    "id": "core-1st-writing-dictation-simple-sentences",
+    "title": "Dictation and First Sentences",
+    "category": "core-academics",
+    "subject": "Reading & Writing",
+    "gradeBand": "1st",
+    "duration": "15-20 min",
+    "materials": [
+      "moveable alphabet or a pencil and lined paper",
+      "a short simple sentence the child helps generate, such as one about their day"
+    ],
+    "description": "Child composes a short sentence about something real, like a pet, a trip, or a feeling, and either builds it with the moveable alphabet or writes it by hand, practicing sound-by-sound encoding.",
+    "steps": [
+      "Ask the child to tell you one true, interesting thing that happened today.",
+      "Help shape it into a short simple sentence together, saying it aloud a few times.",
+      "Say the sentence slowly, word by word, sound by sound, as the child builds or writes each word.",
+      "Read the finished sentence back together, checking it makes sense.",
+      "Save it in a sentence journal to look back on and see growth over time."
+    ],
+    "principle": "Writing about the child's own real experience makes the mechanics of encoding meaningful and motivating, treating writing as genuine self-expression from the very first sentence rather than as copywork of someone else's words.",
+    "adaptDown": "Keep sentences to 3-4 words and let the child dictate while you scribe if hand fatigue is an issue.",
+    "tags": ["dictation", "writing", "encoding", "montessori-language", "self-expression"]
+  },
+  {
+    "id": "core-3rd-reading-grammar-symbols-parts-of-speech",
+    "title": "Grammar Symbols: Analyzing Real Sentences",
+    "category": "core-academics",
+    "subject": "Reading & Writing",
+    "gradeBand": "3rd",
+    "duration": "25-30 min",
+    "materials": [
+      "Montessori grammar symbols (black triangle for noun, red circle for verb, light blue triangle for adjective, etc.) or DIY colored paper shapes",
+      "sentence strips or sentences from the child's own writing or reading"
+    ],
+    "description": "Child uses colored geometric symbols to physically mark the part of speech of each word in a real sentence, making abstract grammar categories visible and playful.",
+    "steps": [
+      "Introduce 2-3 symbols at a time, starting with noun and verb, and explain their meaning.",
+      "Write out a simple real sentence, ideally one the child wrote or is currently reading.",
+      "Have the child place the matching symbol under each word as they identify its job in the sentence.",
+      "Discuss what changes if you swap out just the noun or just the verb for a different word.",
+      "Gradually add more symbols, such as article, adjective, and preposition, over following sessions as comfort grows."
+    ],
+    "principle": "Assigning a distinct color and shape to each part of speech turns an abstract grammatical category into something the child can see and physically sort, which builds intuitive grammar sense well before formal grammar terminology is drilled.",
+    "adaptDown": "Stick to just noun and verb symbols on very short 3-4 word sentences until the concept is solid.",
+    "tags": ["grammar", "parts-of-speech", "montessori-language", "sentence-analysis", "concrete-to-abstract"]
+  },
+  {
+    "id": "core-3rd-writing-word-study-prefixes-suffixes",
+    "title": "Word Study: Building Bigger Words",
+    "category": "core-academics",
+    "subject": "Reading & Writing",
+    "gradeBand": "3rd",
+    "duration": "20-30 min",
+    "materials": [
+      "index cards with common prefixes (un-, re-, pre-) and suffixes (-ing, -ed, -ful) on one set, base words on another",
+      "notebook for a running word list"
+    ],
+    "description": "Child builds and takes apart words using prefix and suffix cards, discovering how meaning shifts systematically and expanding vocabulary through pattern recognition rather than memorized word lists.",
+    "steps": [
+      "Lay out a handful of base word cards, such as play, help, and happy, and a few prefix and suffix cards.",
+      "Have the child combine a base word with different affixes and read the new word aloud each time.",
+      "Discuss how the meaning changes, comparing unhappy to happy, or helpful to helping.",
+      "Look for real examples of these words while reading together over the next few days.",
+      "Add favorite or surprising new words to a running word collector notebook."
+    ],
+    "principle": "Understanding how prefixes and suffixes systematically change meaning gives the child a decoding and spelling tool that generalizes across thousands of words, rather than needing to memorize each word's spelling and definition in isolation.",
+    "adaptUp": "Introduce Greek and Latin roots, such as bio, tele, and graph, to unlock even more vocabulary systematically.",
+    "tags": ["vocabulary", "word-study", "morphology", "montessori-language", "spelling"]
+  },
+  {
+    "id": "core-3rd-writing-narration-journal",
+    "title": "Narration Journal: Telling It Back in Writing",
+    "category": "core-academics",
+    "subject": "Reading & Writing",
+    "gradeBand": "3rd",
+    "duration": "20-30 min",
+    "materials": [
+      "a dedicated notebook",
+      "a living book, article, or documentary the child recently read or watched",
+      "pencil or pen"
+    ],
+    "description": "After reading or hearing a passage, the child narrates what they remember in their own words and writes it down, building comprehension, memory, and composition skill all at once.",
+    "steps": [
+      "Read a passage aloud together or have the child read independently, such as a chapter, article, or short story.",
+      "Close the book and ask the child to simply tell you what happened, in their own words, with no fill-in-the-blank prompts.",
+      "Ask a few open follow-up questions if needed, such as what happened next or how a character felt.",
+      "Have the child write their narration in the journal in a few sentences or a short paragraph.",
+      "Read it back together, celebrating strong details and vivid word choices."
+    ],
+    "principle": "Charlotte Mason's narration method treats comprehension as something demonstrated by retelling in one's own words, which requires and builds deeper processing than answering multiple-choice comprehension questions ever could.",
+    "adaptDown": "Let the child narrate out loud only and have mom scribe a shorter version if handwriting stamina is still limited.",
+    "tags": ["narration", "writing", "comprehension", "living-books", "charlotte-mason"]
+  },
+  {
+    "id": "core-3rd-reading-living-books-chapter-books",
+    "title": "Chapter Book Read-Along with Real Discussion",
+    "category": "core-academics",
+    "subject": "Reading & Writing",
+    "gradeBand": "3rd",
+    "duration": "25-35 min",
+    "materials": [
+      "an engaging chapter book chosen by interest (adventure, animals, historical fiction)",
+      "a bookmark and reading log (optional)"
+    ],
+    "description": "Child reads a chapter independently or aloud from a genuinely engaging book, then discusses plot, characters, and vocabulary in real conversation rather than a worksheet quiz.",
+    "steps": [
+      "Pick up where the story left off and recap briefly what's happened so far.",
+      "Read a chapter, alternating who reads aloud if helpful for stamina and fluency.",
+      "Pause on interesting or unfamiliar vocabulary and guess meaning from context together.",
+      "Discuss the chapter afterward, such as a favorite moment, a prediction, or what a character should have done differently.",
+      "Track finished books on a simple reading log the child enjoys decorating or updating."
+    ],
+    "principle": "A genuinely engaging living book read for the story itself builds reading stamina, vocabulary, and comprehension organically, while real conversation about the plot does the same comprehension-checking work as a quiz without deflating the joy of reading.",
+    "adaptDown": "Read the chapter aloud to the child and let them follow along or read just a page or two independently.",
+    "tags": ["living-books", "reading-fluency", "chapter-books", "comprehension", "interest-led"]
+  },
+  {
+    "id": "core-3rd-writing-research-booklet-project",
+    "title": "Research Booklet on a Chosen Topic",
+    "category": "core-academics",
+    "subject": "Reading & Writing",
+    "gradeBand": "3rd",
+    "duration": "45-60 min across multiple sessions",
+    "materials": [
+      "a few age-appropriate reference books or trustworthy websites on a topic the child is curious about",
+      "blank booklet made of stapled or folded paper",
+      "colored pencils for illustrations"
+    ],
+    "description": "Child picks a topic they're genuinely curious about, gathers a few facts from real sources, and writes and illustrates a short booklet, a scaled-down version of the Montessori elementary research tradition.",
+    "steps": [
+      "Let the child choose a topic they're excited about, such as a favorite animal, a planet, or a historical event.",
+      "Look through 1-2 books or trusted sources together and jot down interesting facts on scratch paper.",
+      "Help organize the facts into a simple sequence: introduction, a few fact pages, and a conclusion.",
+      "Have the child write one to two sentences per page in the booklet, in their own words, not copied.",
+      "Illustrate each page and share the finished booklet with a family member."
+    ],
+    "principle": "Montessori elementary education relies heavily on child-chosen research projects because self-selected topics generate the sustained motivation needed to read for information, synthesize it, and communicate it clearly, skills far more durable than answering assigned report questions.",
+    "adaptDown": "Limit to 3-4 pages and let the child dictate sentences for mom to scribe if writing stamina is still building.",
+    "tags": ["research", "writing", "interest-led", "montessori-elementary", "project-based"]
+  },
+  {
+    "id": "core-1st-science-five-senses-exploration",
+    "title": "Exploring the World with Five Senses",
+    "category": "core-academics",
+    "subject": "Science",
+    "gradeBand": "1st",
+    "duration": "20-30 min",
+    "materials": [
+      "a mystery bag or box",
+      "a handful of household objects with distinct textures, smells, or sounds",
+      "blindfold (optional)"
+    ],
+    "description": "Child explores objects using one sense at a time, such as touch, smell, sound, or sight, building the vocabulary and observational habits that are the foundation of all later scientific inquiry.",
+    "steps": [
+      "Fill a bag with 4-5 varied objects, such as a pinecone, a spoon, a cotton ball, and a small bell.",
+      "Have the child reach in without looking and describe what they feel before guessing the object.",
+      "Repeat with smell, using safe household scents, and sound, shaking containers with different fillings.",
+      "Talk about descriptive words together, such as rough, smooth, sharp, muffled, and ringing.",
+      "Record a few favorite observations in a simple science notebook with a drawing."
+    ],
+    "principle": "Careful sensory observation is the root skill underlying the scientific method, and Montessori education deliberately isolates one sense at a time so the young child learns to observe precisely rather than in vague generalities.",
+    "adaptUp": "Have the child sort the objects into categories they invent themselves based on shared properties.",
+    "tags": ["sensory-exploration", "observation", "montessori-science", "scientific-method", "hands-on"]
+  },
+  {
+    "id": "core-1st-science-sink-or-float-properties",
+    "title": "Sink or Float: Predicting and Testing",
+    "category": "core-academics",
+    "subject": "Science",
+    "gradeBand": "1st",
+    "duration": "20-25 min",
+    "materials": [
+      "a large bowl or tub of water",
+      "a collection of small household objects (cork, coin, spoon, plastic toy, rock, sponge)",
+      "towel",
+      "simple recording sheet or notebook"
+    ],
+    "description": "Child predicts whether each object will sink or float, tests it in water, and records results, practicing the full mini scientific method of hypothesis, test, and observation.",
+    "steps": [
+      "Gather a mixed collection of objects and lay them out on the towel.",
+      "Before testing, ask the child to predict sink or float for each and say why.",
+      "Test one object at a time in the water, observing and comparing to the prediction.",
+      "Sort the objects into two piles afterward: sank and floated.",
+      "Talk about any surprises and what might explain them, such as weight, air pockets, or material."
+    ],
+    "principle": "Making a prediction before testing turns simple play into real scientific thinking, teaching the child that ideas about the world should be tested against evidence rather than just asserted.",
+    "adaptDown": "Skip written predictions and just talk through guesses out loud before each test.",
+    "tags": ["scientific-method", "physical-science", "prediction", "hands-on", "observation"]
+  },
+  {
+    "id": "core-1st-science-plant-life-cycle-seed-growing",
+    "title": "Growing and Watching a Seed",
+    "category": "core-academics",
+    "subject": "Science",
+    "gradeBand": "1st",
+    "duration": "15 min setup, then daily observation",
+    "materials": [
+      "a few fast-sprouting seeds (beans, sunflower)",
+      "a clear cup or jar",
+      "paper towel",
+      "soil for a second cup (optional, for comparison)",
+      "a simple growth journal"
+    ],
+    "description": "Child plants a seed in a clear container against the glass so roots and shoots are visible from day one, observing and recording the plant life cycle in real time.",
+    "steps": [
+      "Line a clear cup with a damp paper towel and tuck a bean seed between the towel and the glass.",
+      "Keep the towel moist and place the cup somewhere sunny.",
+      "Check daily for changes, drawing or noting what's observed in a growth journal.",
+      "Once roots and a shoot appear, transplant into soil and continue observing above-ground growth.",
+      "Discuss the stages witnessed: seed, root, shoot, leaves, and, if time allows, flower or fruit."
+    ],
+    "principle": "Watching a real living process unfold slowly, day by day, builds patience and a genuine felt understanding of biological life cycles that a diagram or worksheet about the life cycle of a plant cannot replicate.",
+    "adaptUp": "Have the child design a simple comparison experiment, such as seeds in light versus dark, or with versus without water, and track results.",
+    "tags": ["botany", "life-cycle", "observation", "montessori-science", "nature-study"]
+  },
+  {
+    "id": "core-1st-science-animal-classification-sorting",
+    "title": "Sorting Animals by Group",
+    "category": "core-academics",
+    "subject": "Science",
+    "gradeBand": "1st",
+    "duration": "20-25 min",
+    "materials": [
+      "a set of toy animals or animal picture cards covering mammals, birds, fish, reptiles, and insects",
+      "sorting mats or paper labeled with each group",
+      "field guide or picture book of animals (optional)"
+    ],
+    "description": "Child sorts familiar animals into basic classification groups by shared physical features, such as fur versus feathers versus scales, an early hands-on introduction to Montessori zoology classification.",
+    "steps": [
+      "Spread out the animal figures or cards and name each one together.",
+      "Introduce one classification feature at a time, such as whether it has fur, feathers, scales, or something else.",
+      "Sort animals into group mats based on that feature, discussing borderline or surprising cases.",
+      "Talk about a defining trait of each group, such as mammals nursing their young or birds laying eggs and having feathers.",
+      "Look up one animal that surprised the child in a picture book or field guide for more detail."
+    ],
+    "principle": "Sorting concrete animal examples into groups by observable shared traits mirrors real scientific classification and builds the categorizing habit of mind at the child's own developmental level, well before abstract taxonomy terms are needed.",
+    "adaptDown": "Limit to just two contrasting groups at first, such as fur versus feathers, before introducing more categories.",
+    "tags": ["zoology", "classification", "montessori-science", "sorting", "animals"]
+  },
+  {
+    "id": "core-3rd-science-elements-intro-periodic-table",
+    "title": "Meeting the Elements",
+    "category": "core-academics",
+    "subject": "Science",
+    "gradeBand": "3rd",
+    "duration": "25-35 min",
+    "materials": [
+      "a simplified periodic table chart or printout",
+      "small samples or pictures of familiar elements (aluminum foil, a copper penny, pencil graphite for carbon, a helium balloon)",
+      "notebook"
+    ],
+    "description": "Child is introduced to the idea that everything is made of basic building-block elements, examining a handful of familiar, real examples before ever seeing the full periodic table as an abstraction.",
+    "steps": [
+      "Show a few everyday objects and ask what they might be made of at their most basic level.",
+      "Introduce 4-5 familiar elements with real or pictured samples, such as aluminum, copper, carbon, oxygen, and helium.",
+      "Look at a simplified periodic table and find those elements, noting their symbols.",
+      "Talk about how elements combine to form compounds using a familiar example, such as water being made of hydrogen and oxygen.",
+      "Record the elements explored in a science notebook with the sample or a drawing."
+    ],
+    "principle": "Montessori's elementary science deliberately starts the story of matter with concrete, familiar element samples rather than the abstract chart, because the child needs a tangible entry point before the periodic table's structure becomes meaningful.",
+    "adaptDown": "Focus on just 2-3 elements the child can actually hold or see, skipping the full periodic table chart.",
+    "tags": ["chemistry", "elements", "montessori-science", "matter", "cosmic-education"]
+  },
+  {
+    "id": "core-3rd-science-chemical-physical-change-experiments",
+    "title": "Physical vs. Chemical Change: Kitchen Experiments",
+    "category": "core-academics",
+    "subject": "Science",
+    "gradeBand": "3rd",
+    "duration": "30-40 min",
+    "materials": [
+      "ice cubes",
+      "baking soda and vinegar",
+      "a bowl",
+      "a cup of sugar or salt and warm water for dissolving",
+      "science notebook"
+    ],
+    "description": "Child runs a set of simple kitchen experiments to directly compare physical changes, such as melting and dissolving, with a genuine chemical change, building the concept from real observed evidence.",
+    "steps": [
+      "Melt an ice cube and discuss whether it's still water, an example of a physical change since it's the same substance in a new form.",
+      "Dissolve sugar or salt into warm water and discuss whether it disappeared or is still there.",
+      "Combine baking soda and vinegar and observe the fizzing reaction, asking if this could be undone by drying it out, an example of a chemical change forming a new substance.",
+      "Compare the three observations side by side, sorting them into physical and chemical columns.",
+      "Record observations and the difference in the science notebook with drawings of what was seen."
+    ],
+    "principle": "Letting the child directly compare a reversible physical change against an irreversible chemical reaction builds the concept from real sensory evidence, which is more durable than memorizing a textbook definition of the two terms.",
+    "adaptUp": "Add a fourth experiment, such as burning a candle or toasting bread, and have the child argue which category it belongs to and why.",
+    "tags": ["chemistry", "chemical-change", "physical-change", "montessori-science", "experiments"]
+  },
+  {
+    "id": "core-3rd-science-simple-machines-exploration",
+    "title": "Simple Machines Scavenger Hunt and Build",
+    "category": "core-academics",
+    "subject": "Science",
+    "gradeBand": "3rd",
+    "duration": "30-40 min",
+    "materials": [
+      "household items representing each simple machine (a doorknob for a wheel and axle, scissors for a lever, a ramp or board for an inclined plane, a jar lid for a screw)",
+      "building materials such as cardboard, string, and a spool for a simple build",
+      "notebook"
+    ],
+    "description": "Child identifies the six simple machines hiding in everyday objects around the house, then builds one from scratch to see the mechanical advantage firsthand.",
+    "steps": [
+      "Introduce the six simple machines briefly with a quick example of each: lever, wheel and axle, pulley, inclined plane, wedge, and screw.",
+      "Go on a scavenger hunt around the house, finding and naming a real example of each type.",
+      "Record findings in the science notebook with a sketch of each machine found.",
+      "Choose one simple machine to build from household materials, such as a ramp for a toy car or a lever to lift a small weight.",
+      "Test the build and discuss how it made the task easier, such as less force needed or a change in direction of force."
+    ],
+    "principle": "Recognizing simple machines in ordinary objects, then physically building and testing one, grounds the abstract idea of mechanical advantage in a hands-on cause-and-effect experience the child creates and controls themselves.",
+    "adaptDown": "Focus on identifying just 2-3 simple machines around the house without the build step.",
+    "tags": ["physics", "simple-machines", "engineering", "hands-on", "observation"]
+  },
+  {
+    "id": "core-3rd-science-weather-station-data-tracking",
+    "title": "Backyard Weather Station",
+    "category": "core-academics",
+    "subject": "Science",
+    "gradeBand": "3rd",
+    "duration": "10-15 min daily, ongoing",
+    "materials": [
+      "an outdoor thermometer",
+      "a simple rain gauge or a straight-sided jar with a ruler",
+      "a wind ribbon or homemade wind sock",
+      "a weather log notebook or chart"
+    ],
+    "description": "Child sets up simple tools to measure daily temperature, rainfall, and wind, tracking real local data over weeks and looking for patterns, an authentic introduction to data collection and earth science.",
+    "steps": [
+      "Set up the thermometer, rain gauge, and wind ribbon somewhere accessible outside.",
+      "Each day at the same time, record temperature, rainfall amount, wind level, and cloud cover.",
+      "After a week or two, graph or chart the temperature data to look for patterns.",
+      "Compare data to the forecast and discuss why real measurements might differ from predictions.",
+      "Connect observations to bigger ideas, such as seasons changing or how weather affects daily plans."
+    ],
+    "principle": "Collecting real, self-gathered data over time teaches the actual practice of science, including measurement, consistency, and looking for patterns in evidence, far more authentically than reading about weather in a textbook.",
+    "adaptDown": "Track just temperature and one simple sunny, cloudy, or rainy observation each day rather than the full set of measurements.",
+    "tags": ["earth-science", "data-collection", "weather", "observation", "hands-on"]
+  },
+  {
+    "id": "core-both-science-nature-study-walk-journal",
+    "title": "Weekly Nature Study Walk",
+    "category": "core-academics",
+    "subject": "Science",
+    "gradeBand": "both",
+    "duration": "45-60 min",
+    "materials": [
+      "nature journals, one per child",
+      "colored pencils",
+      "a simple field guide for local plants, birds, or insects",
+      "a magnifying glass",
+      "a bag for collecting small natural items"
+    ],
+    "description": "The whole family takes a slow observational walk outside, each child stopping to sketch, describe, and identify something that catches their attention, building naturalist observation skills at their own level.",
+    "steps": [
+      "Head outside to a park, trail, or even the backyard with journals in hand.",
+      "Walk slowly, encouraging pauses whenever something interesting is spotted, such as a bug, a leaf shape, or a bird call.",
+      "Each child chooses one thing to sketch closely in their journal, noting date, weather, and details observed.",
+      "Use the field guide together to try to identify the plant or creature found.",
+      "Back home, share journal pages with each other and add any new vocabulary learned."
+    ],
+    "principle": "Regular, unhurried nature observation, a value shared by Montessori and Charlotte Mason approaches, builds real naturalist skills and scientific attentiveness that no indoor curriculum can substitute for, while naturally scaling to each child's own developmental level within the same shared walk.",
+    "adaptUp": "Have the older child research and write a few facts about their find when journaling back home.",
+    "adaptDown": "Let the younger child narrate their observation aloud for mom to help caption instead of writing independently.",
+    "tags": ["nature-study", "observation", "journaling", "montessori-science", "outdoor-learning"]
+  },
+  {
+    "id": "core-both-science-erupting-volcano-chemical-reaction",
+    "title": "Erupting Volcano: A Shared Chemical Reaction",
+    "category": "core-academics",
+    "subject": "Science",
+    "gradeBand": "both",
+    "duration": "30-40 min",
+    "materials": [
+      "baking soda",
+      "vinegar",
+      "dish soap",
+      "red food coloring",
+      "a small bottle or cup",
+      "a tray to contain the mess",
+      "papier-mache or clay volcano shape built beforehand (optional)"
+    ],
+    "description": "The whole family builds and triggers a classic baking-soda-and-vinegar eruption together, a shared chemical reaction experiment that both children can observe and discuss at their own level of explanation.",
+    "steps": [
+      "Build or reuse a simple volcano shape around a small central bottle, or just use a cup on a tray.",
+      "Add a few spoonfuls of baking soda, dish soap, and food coloring into the bottle.",
+      "Let each child take a turn pouring in vinegar and watching the eruption.",
+      "Ask both children what they think is happening, adjusting the explanation to each child's level.",
+      "Repeat with different ratios of baking soda to vinegar and compare which reaction was biggest."
+    ],
+    "principle": "A shared hands-on demonstration lets siblings at different developmental stages engage with the very same evidence simultaneously, with each child building an explanation appropriate to their own reasoning level, from a simple fizzing description to an actual acid-base gas-producing reaction.",
+    "tags": ["chemistry", "chemical-reaction", "hands-on", "family-science", "experiments"]
+  },
+  {
+    "id": "core-1st-history-timeline-of-me-personal-timeline",
+    "title": "Timeline of Me",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "1st",
+    "duration": "30-40 min",
+    "materials": [
+      "a long strip of paper or butcher paper",
+      "family photos from different ages (baby, toddler, now)",
+      "markers",
+      "tape"
+    ],
+    "description": "Child builds a simple personal timeline from birth to now using real family photos, developing an early, concrete sense of chronological time and personal history before tackling world history.",
+    "steps": [
+      "Gather a handful of photos spanning the child's life so far.",
+      "Roll out the paper strip and mark even sections for each year of the child's life.",
+      "Place and tape photos in order, talking about what the child could do at each age.",
+      "Add a few memorable events, such as a trip, learning to ride a bike, or a sibling's birth, along the strip.",
+      "Hang the finished timeline somewhere visible and revisit it occasionally, adding new events."
+    ],
+    "principle": "A concrete, personally meaningful timeline gives a young child their first real grasp of sequential time and the idea of before and after, which is a necessary foundation before abstract historical timelines of eras and centuries will make any sense.",
+    "adaptUp": "Extend the concept to a simple family timeline including parents' and grandparents' major life events.",
+    "tags": ["timeline", "personal-history", "montessori-history", "sequencing", "family"]
+  },
+  {
+    "id": "core-1st-history-community-helpers-field-study",
+    "title": "Meeting Community Helpers",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "1st",
+    "duration": "45-60 min outing",
+    "materials": [
+      "notebook and pencil for questions and notes",
+      "a planned visit or interaction with a local community helper (firefighter, baker, librarian, mail carrier)"
+    ],
+    "description": "Child visits or talks with a real person doing an important community job, asking prepared questions and observing firsthand how that role serves the neighborhood.",
+    "steps": [
+      "Pick a community helper role the child is curious about and come up with 2-3 questions to ask together.",
+      "Visit a fire station, bakery, library, or arrange to observe or talk with the helper directly.",
+      "Ask the prepared questions and let the child observe the environment and tools used.",
+      "Afterward, talk through what was learned and how that job helps the community.",
+      "Have the child draw a picture or dictate a short report about the visit."
+    ],
+    "principle": "Direct, real-world contact with how a community actually functions builds genuine social studies understanding far better than a workbook page about community helpers, and it respects the child's natural curiosity about the adult world around them.",
+    "adaptDown": "If a visit isn't possible, watch a short video of the job and role-play the interaction with props at home instead.",
+    "tags": ["community", "social-studies", "field-study", "interest-led", "real-world"]
+  },
+  {
+    "id": "core-1st-history-neighborhood-mapping",
+    "title": "Mapping Our Neighborhood",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "1st",
+    "duration": "30 min",
+    "materials": [
+      "large paper",
+      "crayons or markers",
+      "a short walk around the block for reference"
+    ],
+    "description": "Child draws a simple map of familiar places near home, such as the park, a friend's house, and the store, building early spatial reasoning and the concept that a map represents real space from above.",
+    "steps": [
+      "Take a short walk around the immediate neighborhood, naming landmarks along the way.",
+      "Back home, talk through what was seen and in what order.",
+      "Draw a simple map together, placing the house in the center and adding nearby landmarks.",
+      "Add simple symbols, such as a tree for the park or a star for a friend's house, and a basic key.",
+      "Use the finished map to plan a route to a nearby destination together."
+    ],
+    "principle": "Mapping a small, personally familiar area first, rather than starting with a world map, lets the child grasp what a map actually represents, real space viewed from above, using space they already know by heart.",
+    "adaptUp": "Introduce a real neighborhood map or satellite image and compare it to the hand-drawn version.",
+    "tags": ["geography", "mapping", "spatial-reasoning", "montessori-geography", "hands-on"]
+  },
+  {
+    "id": "core-1st-history-folktale-living-book-read-aloud",
+    "title": "Folktales from Around the World",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "1st",
+    "duration": "20 min",
+    "materials": [
+      "a collection of folktales or simple biographies from different cultures",
+      "a world map or globe"
+    ],
+    "description": "Child hears a short, vivid folktale from another culture read aloud, then finds that place on a map or globe, connecting story and geography in an early, living-book approach to social studies.",
+    "steps": [
+      "Choose a short folktale from a culture new to the child.",
+      "Read it aloud with expression, pausing to enjoy illustrations if present.",
+      "Find the story's country of origin together on a globe or map.",
+      "Talk about what was similar to or different from stories the child already knows.",
+      "Optionally, act out a favorite scene together or draw a picture of it."
+    ],
+    "principle": "A vivid living story is a far more memorable and human entry point into another culture or place than a factual paragraph about it, and pairing the story with a real map location roots the tale in geographic reality.",
+    "adaptDown": "Choose especially short, highly illustrated folktales and focus mainly on enjoying the story and finding the place on the globe.",
+    "tags": ["living-books", "folktales", "geography", "world-cultures", "read-aloud"]
+  },
+  {
+    "id": "core-3rd-history-timeline-of-life-second-great-lesson",
+    "title": "The Timeline of Life: Earth's Great Story",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "3rd",
+    "duration": "40-50 min",
+    "materials": [
+      "a long black strip of paper representing all of Earth's history, or a printable Timeline of Life chart",
+      "images or figures of key creatures from each era (trilobites, dinosaurs, early mammals)",
+      "tape measure"
+    ],
+    "description": "Child explores a Montessori-style Great Lesson telling the sweeping story of life on Earth across geologic eras, using a long visual timeline to grasp the almost unimaginable scale of deep time.",
+    "steps": [
+      "Roll out the long black strip and explain it represents all of Earth's history to scale.",
+      "Tell the story of life's eras in sequence, from the first simple ocean life through the age of dinosaurs to the rise of mammals, placing creature images along the strip as each era is introduced.",
+      "Have the child notice how small the age of humans portion is compared to the whole strip.",
+      "Discuss one era in more depth based on the child's interest, usually dinosaurs are a hit.",
+      "Follow up over the next few days with a book or documentary going deeper into a chosen era."
+    ],
+    "principle": "Montessori's cosmic education deliberately opens elementary science and history with an awe-inspiring big-picture story, trusting that a sense of wonder at the scale of time motivates far deeper follow-up research than a dry list of era names and dates would.",
+    "adaptDown": "Shorten the timeline to just a few major eras and focus the story on dinosaurs and early mammals, the most captivating parts for younger children.",
+    "tags": ["great-lessons", "timeline-of-life", "cosmic-education", "montessori-history", "deep-time"]
+  },
+  {
+    "id": "core-3rd-history-ancient-civilizations-living-books",
+    "title": "Ancient Civilizations Through Living Books",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "3rd",
+    "duration": "30-40 min",
+    "materials": [
+      "a living book or well-illustrated narrative history of an ancient civilization (Egypt, Mesopotamia, or another culture of interest)",
+      "a map to locate the civilization",
+      "notebook for narration"
+    ],
+    "description": "Child explores an ancient civilization through vivid narrative nonfiction rather than a textbook chapter, focusing on how people met their fundamental needs of food, shelter, tools, and beliefs long ago.",
+    "steps": [
+      "Choose a civilization the child is curious about and locate it on a map first.",
+      "Read a chapter or section of a living book about daily life, tools, or a famous story from that civilization.",
+      "Pause to discuss how people met basic needs, such as food, water, shelter, and safety, with the tools and knowledge they had.",
+      "Have the child narrate what was learned, either aloud or written in the notebook.",
+      "Extend with a simple hands-on connection if desired, such as a craft, recipe, or building technique from that era."
+    ],
+    "principle": "Framing ancient history around Montessori's fundamental needs lens, how people everywhere and always meet the same basic needs for food, shelter, and community, gives the child a meaningful thread connecting every civilization studied, rather than an isolated list of facts to memorize.",
+    "adaptUp": "Compare two different ancient civilizations' approaches to the same fundamental need, such as how Egypt and Mesopotamia each solved irrigation.",
+    "tags": ["ancient-history", "living-books", "fundamental-needs", "montessori-history", "narration"]
+  },
+  {
+    "id": "core-3rd-history-continent-puzzle-map-research",
+    "title": "Continent Puzzle Maps and Country Research",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "3rd",
+    "duration": "35-45 min",
+    "materials": [
+      "Montessori continent puzzle map, or a large printed continent map with removable country pieces",
+      "atlas or globe",
+      "research booklet or notebook"
+    ],
+    "description": "Child works with a puzzle map to internalize a continent's countries and shapes, then researches one country in more depth, connecting spatial geography knowledge to real cultural facts.",
+    "steps": [
+      "Choose a continent and work the puzzle map, naming countries or regions as pieces are placed.",
+      "Trace borders and talk about neighboring countries and notable geographic features, such as mountains, rivers, and deserts.",
+      "Pick one country from that continent to research further using an atlas or trusted source.",
+      "Note 3-5 facts, such as capital, flag, notable landmark, language, and a fun fact, in the research booklet.",
+      "Locate and mark that country's flag or a landmark drawing next to its spot on a printed map."
+    ],
+    "principle": "Building spatial familiarity with a continent through repeated puzzle-map handling before researching a specific country roots factual knowledge in a real mental map, rather than isolated trivia disconnected from place.",
+    "adaptDown": "Focus on just locating and naming a handful of countries on the puzzle map without the deeper single-country research step.",
+    "tags": ["geography", "puzzle-maps", "research", "montessori-geography", "world-cultures"]
+  },
+  {
+    "id": "core-3rd-history-local-history-oral-interview-project",
+    "title": "Local History Detective: Family and Community Interviews",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "3rd",
+    "duration": "45-60 min across sessions",
+    "materials": [
+      "notebook with prepared interview questions",
+      "a recording device or phone (optional)",
+      "access to a grandparent, older neighbor, or local historical society or library"
+    ],
+    "description": "Child interviews a family member or community elder about how things used to be, practicing historical inquiry as a living, first-person investigation rather than a textbook chapter about the past.",
+    "steps": [
+      "Brainstorm together what the child is curious about, such as what school was like, what the neighborhood looked like, or family stories.",
+      "Write out 4-6 interview questions in advance.",
+      "Conduct the interview with a relative, neighbor, or family friend, taking notes or recording with permission.",
+      "Afterward, help the child organize what was learned into a short written or oral summary.",
+      "Compare what was learned to how things are today, discussing what's changed and why."
+    ],
+    "principle": "Oral history interviews turn the child into an active historian gathering primary-source evidence firsthand, which builds real historical thinking skills and a personal connection to the past that a secondhand textbook account cannot offer.",
+    "adaptDown": "Shorten to 2-3 simple questions and have mom help write down the answers as the child listens and asks.",
+    "tags": ["oral-history", "interview", "local-history", "primary-sources", "interest-led"]
+  },
+  {
+    "id": "core-both-history-family-read-aloud-historical-fiction",
+    "title": "Family Read-Aloud: Historical Fiction Chapter Book",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "both",
+    "duration": "20-30 min daily",
+    "materials": [
+      "a historical fiction chapter book appropriate for both children's interest levels (such as one set in a pioneer era, ancient world, or another engaging historical period)",
+      "a world map or timeline for reference"
+    ],
+    "description": "The whole family reads a chapter of historical fiction together each day, dropping both children into a specific historical time and place through story and character rather than dates and facts.",
+    "steps": [
+      "Choose a historical fiction book together that will appeal to both children's interests.",
+      "Read a chapter aloud each day, with everyone gathered together.",
+      "Pause occasionally to locate the setting on a map or note the time period on a timeline.",
+      "Discuss the chapter afterward, letting each child respond at their own level, from commenting on characters and feelings to connecting to historical context.",
+      "Look up one real historical detail from the chapter together when curiosity strikes."
+    ],
+    "principle": "A shared read-aloud lets two children of different ages inhabit the same historical story simultaneously, each drawing what they're developmentally ready for from character, plot, and setting, while the daily ritual builds sustained interest in a period that isolated fact sheets never could.",
+    "tags": ["read-aloud", "historical-fiction", "living-books", "family-learning", "narration"]
+  },
+  {
+    "id": "core-both-history-great-lesson-coming-of-humans",
+    "title": "Third Great Lesson: The Coming of Humans",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "both",
+    "duration": "40-50 min",
+    "materials": [
+      "black timeline strip or printed hominid timeline chart",
+      "pictures of early humans and their tools, fire, and shelter",
+      "storytelling props if desired (a piece of flint, a small pot, a scrap of woven fabric)"
+    ],
+    "description": "The family hears the Montessori Third Great Lesson, a dramatic storytelling of how early humans met their fundamental needs using intelligence and tools, giving both children a shared origin story for human history at their own level of understanding.",
+    "steps": [
+      "Set the scene by telling the story of early humans appearing on Earth and needing to meet the same basic needs as everyone before them: food, shelter, warmth, and safety.",
+      "Use the timeline and pictures to show roughly how long ago this was compared to the age of the Earth already explored.",
+      "Highlight key human inventions in order, such as fire, tools, clothing, shelter, and farming, discussing how each solved a real problem.",
+      "Let each child ask questions and follow their own curiosity, with the older child digging into a specific era or invention and the younger child into the story and pictures.",
+      "Follow up with each child's own project, such as the older child researching a specific human invention and the younger child drawing a scene from the story."
+    ],
+    "principle": "Presenting human history as one continuous dramatic story of fundamental needs met with growing ingenuity, rather than a memorized timeline of eras, gives children of any age an emotionally resonant frame for understanding why history happened the way it did, which each child can then explore further at their own depth.",
+    "tags": ["great-lessons", "cosmic-education", "human-history", "montessori-history", "fundamental-needs"]
+  }
+]

@@ -1,0 +1,615 @@
+[
+  {
+    "id": "practical-life-both-flower-arranging",
+    "title": "Flower Arranging",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "both",
+    "duration": "15-20 min",
+    "materials": ["Fresh or grocery-store flowers", "Small pitcher or vase", "Scissors", "Small tray", "Sponge or cloth for spills"],
+    "description": "Child trims stems and arranges flowers in a vase to bring order and beauty to a space they care about.",
+    "steps": [
+      "Set up a tray with the vase, scissors, a small pitcher of water, and the flowers.",
+      "Show the child how to hold scissors and cut each stem at an angle, one at a time.",
+      "Fill the vase about halfway with water from the pitcher.",
+      "Place stems into the vase one by one, turning the vase to check the arrangement from all sides.",
+      "Choose a spot for the finished arrangement and wipe up any water drops on the tray."
+    ],
+    "principle": "Working with real, breakable materials in a controlled sequence builds concentration and fine motor precision, while completing a beautiful, useful task for the home connects effort to visible care for the environment.",
+    "adaptUp": "Have the 3rd grader work with varied stem lengths and try a spiral-stem technique for a fuller, more balanced arrangement.",
+    "adaptDown": "Use a few large-stemmed flowers and skip cutting at an angle — just trimming straight across is enough for a 1st grader.",
+    "tags": ["fine motor", "care of environment", "order", "independence", "beauty"]
+  },
+  {
+    "id": "practical-life-both-table-setting",
+    "title": "Setting the Table",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "both",
+    "duration": "10-15 min",
+    "materials": ["Placemats", "Plates", "Forks, spoons, knives", "Napkins", "Cups"],
+    "description": "Child learns to set a complete, correctly arranged place setting for the family before a meal.",
+    "steps": [
+      "Show a single finished place setting as a model to copy.",
+      "Have the child count how many people are eating and gather that many of each item.",
+      "Place the mat, then plate centered on it, working around the table one seat at a time.",
+      "Add napkin to the left, fork on the napkin, knife and spoon to the right of the plate.",
+      "Set a cup at the top right of each plate and do a final walk-around check against the model."
+    ],
+    "principle": "Repeating a fixed sequence for a real, needed task builds order and gives the child a genuine, valued role in family life rather than a pretend chore.",
+    "adaptUp": "3rd graders can fold napkins into a decorative shape and add a formal setting with a bread plate or extra utensil for a special meal.",
+    "adaptDown": "For a 1st grader, limit the setting to plate, one utensil, and a napkin until the basic sequence feels automatic.",
+    "tags": ["sequencing", "independence", "care of environment", "order", "family contribution"]
+  },
+  {
+    "id": "practical-life-both-window-washing",
+    "title": "Washing a Window or Mirror",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "both",
+    "duration": "10-15 min",
+    "materials": ["Small spray bottle with diluted vinegar-water solution", "Squeegee or microfiber cloth", "Bucket", "Small towel for the sill"],
+    "description": "Child cleans a low window or mirror from top to bottom using a controlled, repeatable motion.",
+    "steps": [
+      "Lay a towel along the sill to catch drips.",
+      "Spray the glass lightly and evenly, working from the top down.",
+      "Wipe or squeegee in overlapping S-shaped strokes, top to bottom.",
+      "Polish any streaks with a dry section of the cloth.",
+      "Step back to check the whole surface, then dry the sill and put tools away."
+    ],
+    "principle": "The full-body, top-to-bottom motion refines large-muscle control and teaches a child to evaluate their own work against a clear standard — clean glass — rather than relying on an adult's approval.",
+    "adaptUp": "Give the 3rd grader a full window with multiple panes and ask them to work out an efficient order for cleaning all of them.",
+    "adaptDown": "A 1st grader can start on a small hand mirror or a single low pane before moving to a full window.",
+    "tags": ["care of environment", "gross motor", "independence", "order", "self-evaluation"]
+  },
+  {
+    "id": "practical-life-1st-pouring-practice",
+    "title": "Pouring Without Spilling",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "1st",
+    "duration": "10 min",
+    "materials": ["Two small pitchers or measuring cups", "Dry rice or dried beans (for first practice)", "Tray", "Sponge"],
+    "description": "Child practices pouring rice or water from one small pitcher into another, aiming for a controlled, spill-free pour.",
+    "steps": [
+      "Set both pitchers on a tray, one filled with rice about a third full.",
+      "Show the child how to grip the handle with one hand and steady the spout with the other.",
+      "Have them tip the full pitcher slowly, watching the stream rather than the container.",
+      "Pour back and forth several times, then switch to water once rice pours cleanly.",
+      "Wipe the tray with the sponge and reset it for the next turn."
+    ],
+    "principle": "Isolating one movement — the controlled tilt and stop of pouring — lets a young child perfect hand-eye coordination and builds the concentration needed before combining pouring with cooking or serving tasks.",
+    "adaptUp": "Once spill-free, move on to measuring exact cup and half-cup amounts to prepare for recipe work.",
+    "tags": ["fine motor", "hand-eye coordination", "independence", "kitchen", "concentration"]
+  },
+  {
+    "id": "practical-life-3rd-precise-measuring-pouring",
+    "title": "Measuring and Pouring Exact Amounts",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "3rd",
+    "duration": "15-20 min",
+    "materials": ["Set of measuring cups and spoons", "Liquid (water or milk)", "Dry ingredient (flour or oats)", "Mixing bowl", "A simple recipe card with measurements"],
+    "description": "Child reads a recipe's measurements and pours exact quantities of wet and dry ingredients into a bowl.",
+    "steps": [
+      "Read the recipe card together and identify each measurement listed.",
+      "Select the correct-sized measuring cup or spoon for each ingredient.",
+      "Level off dry ingredients with a flat edge and check liquid amounts at eye level.",
+      "Pour each measured ingredient into the bowl in the order listed.",
+      "Compare the finished amounts against the recipe card to self-check accuracy."
+    ],
+    "principle": "Translating written measurements into a physical, correct quantity connects abstract numbers to real consequences, building both math sense and the self-checking habit central to Montessori work.",
+    "adaptDown": "Simplify to a single ingredient and round measurements (whole cups only) for a 1st grader working alongside.",
+    "tags": ["measurement", "sequencing", "kitchen", "independence", "self-correction"]
+  },
+  {
+    "id": "practical-life-both-sweeping-dustpan",
+    "title": "Sweeping with Broom and Dustpan",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "both",
+    "duration": "10 min",
+    "materials": ["Child-sized broom", "Dustpan and brush", "Small pile of crumbs or dry debris to practice on"],
+    "description": "Child sweeps a defined floor area into a neat pile and collects it in a dustpan without spilling it back out.",
+    "steps": [
+      "Mark or point out the boundary of the area to be swept.",
+      "Show short, controlled strokes that gather debris toward the center rather than scattering it.",
+      "Sweep the pile onto the edge of the dustpan held flat against the floor.",
+      "Lift the dustpan carefully and carry it to the trash without tipping.",
+      "Check the floor for any missed spots and repeat if needed."
+    ],
+    "principle": "A defined start and end point gives the child a clear, achievable goal, and the physical rhythm of sweeping builds gross motor control while reinforcing that caring for shared space is a normal, expected contribution.",
+    "adaptUp": "A 3rd grader can sweep a full room and decide how to organize the task, such as sweeping toward a single collection point.",
+    "adaptDown": "Give a 1st grader a small, clearly bordered area, like one tile square, to keep the task achievable.",
+    "tags": ["care of environment", "gross motor", "order", "sequencing", "chores"]
+  },
+  {
+    "id": "practical-life-1st-soft-fruit-slicing",
+    "title": "Slicing Soft Fruit",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "1st",
+    "duration": "10-15 min",
+    "materials": ["Banana, strawberries, or soft peeled fruit", "Child-safe serrated or nylon knife", "Cutting board", "Small plate"],
+    "description": "Child practices safe knife handling by slicing soft, easy-to-cut fruit into pieces for a snack.",
+    "steps": [
+      "Wash hands and the fruit together before starting.",
+      "Show the claw grip: fingertips curled under, guiding hand away from the blade.",
+      "Demonstrate cutting straight down through the fruit on the board, not toward the body.",
+      "Let the child slice several pieces, checking their grip each time.",
+      "Arrange the slices on a plate and clean the board and knife when done."
+    ],
+    "principle": "Real tools used with real safety rules, not toy substitutes, respect a child's capability and build the focus and hand strength needed before tackling firmer foods.",
+    "adaptUp": "A 3rd grader is ready to move to firmer vegetables and a real (supervised) chef's knife.",
+    "tags": ["fine motor", "kitchen", "independence", "safety", "food prep"]
+  },
+  {
+    "id": "practical-life-3rd-vegetable-chopping",
+    "title": "Chopping Vegetables",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "3rd",
+    "duration": "15-20 min",
+    "materials": ["Firm vegetable such as cucumber or carrot", "Child-appropriate chef's knife", "Cutting board", "Bowl for finished pieces"],
+    "description": "Child chops a firmer vegetable into even pieces using proper knife grip and a bridge or claw hand position.",
+    "steps": [
+      "Review the claw grip and knife safety rules before starting.",
+      "Cut the vegetable in half first to create a flat, stable base on the board.",
+      "Slice into even planks, then rotate and cut into sticks or cubes.",
+      "Keep the guiding hand's fingertips curled back throughout each cut.",
+      "Transfer the pieces to the bowl and wipe down the board and knife."
+    ],
+    "principle": "Graduating to firmer foods and a real knife once the basic grip is automatic respects the child's growing capability and builds real independence in the kitchen rather than keeping skills at a beginner level indefinitely.",
+    "adaptDown": "A 1st grader can do this alongside with softer vegetables like cucumber, skipping the initial halving step.",
+    "tags": ["fine motor", "kitchen", "independence", "safety", "food prep"]
+  },
+  {
+    "id": "practical-life-1st-simple-snack-assembly",
+    "title": "Making a No-Cook Snack",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "1st",
+    "duration": "10 min",
+    "materials": ["Bread, crackers, or tortilla", "Spreadable topping like butter or nut butter", "Butter knife", "Small plate"],
+    "description": "Child independently assembles a simple snack from start to finish, from gathering ingredients to cleaning up.",
+    "steps": [
+      "Gather all ingredients and tools onto a tray before starting.",
+      "Spread the topping evenly using the butter knife, working corner to corner.",
+      "Add any extra toppings like banana slices or a light sprinkle of cinnamon.",
+      "Place the finished snack on the plate and carry it to the table carefully.",
+      "Wash the knife and wipe the counter before sitting down to eat."
+    ],
+    "principle": "Completing an entire task cycle — prep, make, serve, and clean up — without adult rescue is what builds real independence, not just the cooking step alone.",
+    "adaptUp": "A 3rd grader can plan and prepare a snack for a younger sibling too, adding a step of serving someone else.",
+    "tags": ["independence", "kitchen", "sequencing", "food prep", "self-care"]
+  },
+  {
+    "id": "practical-life-3rd-recipe-card-sequencing",
+    "title": "Following a Written Recipe",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "3rd",
+    "duration": "25-30 min",
+    "materials": ["Simple written recipe card (3-6 steps)", "Ingredients listed on the card", "Basic kitchen tools as needed", "Apron"],
+    "description": "Child reads and follows a multi-step written recipe independently, checking off each step as it's completed.",
+    "steps": [
+      "Read the whole recipe once through before touching any ingredients.",
+      "Gather every ingredient and tool listed and set them out in order.",
+      "Work through each step in sequence, rereading as needed rather than relying on memory.",
+      "Check off or point to each completed step before moving to the next.",
+      "Taste-test or evaluate the result and note anything to change next time."
+    ],
+    "principle": "Following written instructions in order to produce a real result builds executive function — planning ahead, sequencing, and self-monitoring — skills that transfer directly to independent academic work.",
+    "adaptDown": "A 1st grader can help with a shortened, 2-3 step version of the same recipe, focusing on one step at a time read aloud.",
+    "tags": ["sequencing", "executive function", "kitchen", "independence", "reading"]
+  },
+  {
+    "id": "practical-life-both-hand-dishwashing",
+    "title": "Washing Dishes by Hand",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "both",
+    "duration": "15 min",
+    "materials": ["Basin or sink with warm soapy water", "Dish brush or sponge", "Rinse basin or running water", "Dish rack or towel"],
+    "description": "Child washes a small stack of unbreakable dishes, working through wash, rinse, and dry in order.",
+    "steps": [
+      "Scrape food scraps into the trash or compost before washing.",
+      "Wash each item with the sponge, checking both sides for food residue.",
+      "Rinse thoroughly under clean water until no suds remain.",
+      "Set each piece in the rack to air dry, or dry it by hand with a towel.",
+      "Wipe down the sink and counter area when finished."
+    ],
+    "principle": "A multi-stage task with a clear order — scrape, wash, rinse, dry — teaches a child to hold a sequence in mind and evaluate completion at each stage rather than rushing to the end.",
+    "adaptUp": "A 3rd grader can take on a full sink of mixed dishes and decide the most efficient washing order themselves.",
+    "adaptDown": "Start a 1st grader with just 2-3 plastic items so the sequence stays manageable.",
+    "tags": ["sequencing", "care of environment", "independence", "chores", "order"]
+  },
+  {
+    "id": "practical-life-1st-lacing-cards",
+    "title": "Lacing Cards",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "1st",
+    "duration": "10-15 min",
+    "materials": ["Lacing cards or sturdy cardboard shapes with hole-punched edges", "Shoelace or thick cord with a taped tip"],
+    "description": "Child threads a lace in and out of holes around a card's edge, building the finger control needed for tying and sewing later.",
+    "steps": [
+      "Show how to hold the card steady in one hand while guiding the lace with the other.",
+      "Start at one hole and thread the lace up through it from underneath.",
+      "Cross to the next hole and thread down through it, alternating over and under.",
+      "Continue around the entire card until the pattern is complete.",
+      "Unlace it fully and reset the card for the next round of practice."
+    ],
+    "principle": "The repetitive over-under motion isolates the small muscle movements needed for shoe-tying and sewing, and the built-in end point — finishing the loop — teaches a child to see a task through to completion.",
+    "adaptUp": "Once lacing is easy, move on to real hand-sewing with a blunt needle and thread.",
+    "tags": ["fine motor", "sequencing", "independence", "hand-eye coordination"]
+  },
+  {
+    "id": "practical-life-3rd-sewing-a-button",
+    "title": "Sewing on a Button",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "3rd",
+    "duration": "15-20 min",
+    "materials": ["Large button with 2-4 holes", "Blunt tapestry needle", "Thick thread or yarn", "Scrap fabric or felt", "Scissors"],
+    "description": "Child sews a button onto a piece of scrap fabric using an in-and-out stitch, then knots and trims the thread.",
+    "steps": [
+      "Thread the needle and tie a knot at the end of the thread.",
+      "Push the needle up through the fabric and one hole of the button.",
+      "Cross down through a second hole and back through the fabric, pulling snug but not tight.",
+      "Repeat the up-and-down stitch through each hole 3-4 times to secure it.",
+      "Tie off with a small knot on the underside and trim the extra thread."
+    ],
+    "principle": "Coordinating two hands to guide a sharp tool through small, precise targets demands sustained concentration, and producing a genuinely useful, wearable result connects fine motor practice to real-world purpose.",
+    "adaptDown": "A 1st grader can practice the same in-and-out motion on a large sewing card before handling a real needle and button.",
+    "tags": ["fine motor", "concentration", "independence", "sequencing", "tool use"]
+  },
+  {
+    "id": "practical-life-both-garden-bed-planting-care",
+    "title": "Planting and Tending a Garden Bed",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "both",
+    "duration": "20-30 min",
+    "materials": ["Small garden bed or large pot", "Seeds or seedlings", "Trowel", "Watering can", "Gardening gloves"],
+    "description": "Child plants seeds or seedlings in a designated bed and takes on ongoing responsibility for watering and checking them.",
+    "steps": [
+      "Loosen the soil with the trowel and dig holes at the spacing shown on the seed packet.",
+      "Place a seed or seedling in each hole and cover gently with soil.",
+      "Water immediately after planting, keeping the stream slow and gentle.",
+      "Mark a daily or weekly check-in time to observe growth and water as needed.",
+      "Record simple observations (height, new leaves) in a garden notebook each week."
+    ],
+    "principle": "Caring for a living thing that depends on consistent attention builds a sense of responsibility that a household chore alone cannot — the plant's wellbeing gives the routine real stakes.",
+    "adaptUp": "A 3rd grader can track growth with measurements and simple sketches over several weeks, connecting the activity to observation and data recording.",
+    "adaptDown": "A 1st grader can focus on planting one or two easy seeds, like beans or sunflowers, and simply water on a set schedule.",
+    "tags": ["care of environment", "responsibility", "nature", "gardening", "observation"]
+  },
+  {
+    "id": "practical-life-1st-greeting-a-guest",
+    "title": "Greeting a Guest",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "1st",
+    "duration": "10 min role-play, ongoing in practice",
+    "materials": ["None required (role-play with a family member)"],
+    "description": "Child practices a short, specific script and set of actions for welcoming someone at the door.",
+    "steps": [
+      "Practice the words: 'Hello, my name is ___. Welcome!' with eye contact and a smile.",
+      "Role-play opening the door, saying the greeting, and inviting the guest inside.",
+      "Practice offering to take a coat or show the guest where to sit.",
+      "Switch roles so the child also practices being the guest being greeted.",
+      "Use the real script next time an actual visitor arrives."
+    ],
+    "principle": "Rehearsing a specific, concrete social script in a low-pressure role-play makes the behavior automatic, so the child has a ready tool for a real social moment instead of feeling put on the spot.",
+    "adaptUp": "A 3rd grader can practice more nuanced situations, like greeting an adult they don't know well or making small talk while waiting for a parent.",
+    "tags": ["grace and courtesy", "social skills", "role-play", "independence"]
+  },
+  {
+    "id": "practical-life-3rd-conflict-resolution-script",
+    "title": "A Script for Working Out a Disagreement",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "3rd",
+    "duration": "15 min practice, ongoing in real use",
+    "materials": ["Paper and pencil to write the steps as a reference card"],
+    "description": "Child learns a simple, repeatable process for resolving a disagreement with a sibling or friend calmly and fairly.",
+    "steps": [
+      "Write out four steps together: say how you feel, listen to the other person, name what each person wants, and agree on a next step.",
+      "Role-play a mild disagreement (like whose turn it is) using the four steps aloud.",
+      "Practice using 'I feel ___ when ___' phrasing instead of blaming language.",
+      "Post the steps somewhere visible as a reminder card.",
+      "Debrief afterward: ask what felt hard and what worked."
+    ],
+    "principle": "Elementary-age children are ready to reason about fairness and social rules rather than just follow adult-modeled manners, so giving them an explicit process builds real conflict-resolution skill and a sense of agency in their own relationships.",
+    "adaptDown": "A 1st grader can use a simplified two-step version: say how you feel, then say what you want.",
+    "tags": ["grace and courtesy", "conflict resolution", "social skills", "executive function"]
+  },
+  {
+    "id": "practical-life-both-laundry-folding-matching",
+    "title": "Folding and Matching Laundry",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "both",
+    "duration": "15-20 min",
+    "materials": ["Basket of clean laundry (mixed items)", "Flat folding surface like a bed or table"],
+    "description": "Child sorts a basket of clean laundry by type, matches pairs, and folds items using a consistent method for each type.",
+    "steps": [
+      "Sort the basket into piles by category: socks, shirts, pants, towels.",
+      "Match socks into pairs by color and size.",
+      "Fold shirts using a consistent method: sleeves in, then fold in half or thirds.",
+      "Fold pants in half lengthwise, then in half or thirds again.",
+      "Stack each category neatly and carry to the right drawer or shelf."
+    ],
+    "principle": "Sorting and matching by attribute is a classification skill that underlies later math and reading work, and folding with a consistent, repeatable method builds order and pride in a job done well.",
+    "adaptUp": "A 3rd grader can time themselves or sort for the whole family's laundry, adding an efficiency challenge.",
+    "adaptDown": "A 1st grader can focus on socks and towels only, which have simpler, more forgiving folds.",
+    "tags": ["classification", "sequencing", "order", "chores", "independence"]
+  },
+  {
+    "id": "practical-life-3rd-hand-tool-building",
+    "title": "Building with Real Hand Tools",
+    "category": "practical-life",
+    "subject": "Practical Life",
+    "gradeBand": "3rd",
+    "duration": "30-40 min",
+    "materials": ["Simple wood scraps or a beginner build kit", "Child-sized screwdriver and hammer", "Wood screws or nails", "Safety glasses", "Sandpaper"],
+    "description": "Child builds a simple project, like a birdhouse or small box, using real hand tools under close supervision.",
+    "steps": [
+      "Put on safety glasses and review the safety rules for each tool before starting.",
+      "Lay out all pieces and check them against a simple plan or picture.",
+      "Practice starting a screw or nail with light taps or turns before applying full pressure.",
+      "Assemble the pieces in order, checking that joints are square before securing them.",
+      "Sand any rough edges smooth and inspect the finished piece together."
+    ],
+    "principle": "Using real tools that require care and precision — rather than toy versions — respects a child's growing physical capability and builds patience, planning, and the confidence that comes from making something that actually works.",
+    "adaptDown": "A 1st grader can help with sanding and holding pieces steady while an adult or older sibling handles the screwdriver.",
+    "tags": ["tool use", "fine motor", "independence", "sequencing", "building"]
+  },
+  {
+    "id": "sensorial-both-mystery-bag-touch-guess",
+    "title": "Mystery Bag: Touch and Guess",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "both",
+    "duration": "10-15 min",
+    "materials": ["Opaque cloth bag or pillowcase", "6-8 small familiar objects (button, key, spoon, ball, block, comb)"],
+    "description": "Child reaches into a bag without looking and identifies objects by touch alone, describing their features before pulling them out.",
+    "steps": [
+      "Place several familiar objects inside the bag out of sight.",
+      "Have the child reach in with one hand and choose one object without looking.",
+      "Ask them to describe its shape, texture, and size using words before guessing what it is.",
+      "Pull the object out to check the guess.",
+      "Repeat with each object, then switch roles if playing with a sibling."
+    ],
+    "principle": "Isolating the sense of touch from vision forces the brain to build a mental image from tactile information alone, sharpening the stereognostic sense and expanding descriptive vocabulary at the same time.",
+    "adaptUp": "A 3rd grader can try identifying pairs of similar objects (two kinds of keys, two coins) by touch alone, a much finer discrimination.",
+    "adaptDown": "A 1st grader can start by matching two identical objects by feel, one in each hand, before guessing objects by name.",
+    "tags": ["stereognostic sense", "touch", "vocabulary", "concentration", "sensorial"]
+  },
+  {
+    "id": "sensorial-1st-sound-matching-shakers",
+    "title": "Sound Matching Shakers",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "1st",
+    "duration": "10 min",
+    "materials": ["6 identical small opaque containers (film canisters or spice jars)", "Pairs of fillers: rice, dried beans, pebbles"],
+    "description": "Child shakes paired containers and listens carefully to match the two that make the same sound.",
+    "steps": [
+      "Fill pairs of containers with the same material so each sound has a match.",
+      "Mix all containers up on a tray without looking at what's inside.",
+      "Shake one container, listen closely, then shake another to compare.",
+      "Set matched pairs aside and continue until all pairs are found.",
+      "Open the containers together to check and see what made each sound."
+    ],
+    "principle": "Isolating sound from sight trains careful, focused listening, an auditory discrimination skill that also supports the sound work needed for early reading.",
+    "adaptUp": "Once matching is easy, move to ordering the shakers from quietest to loudest instead of matching pairs.",
+    "tags": ["auditory discrimination", "sensorial", "concentration", "matching"]
+  },
+  {
+    "id": "sensorial-3rd-sound-grading-sequence",
+    "title": "Grading Sounds from Quiet to Loud",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "3rd",
+    "duration": "15 min",
+    "materials": ["6-8 identical opaque containers", "Varying small amounts of the same filler (e.g., rice) in each, from a pinch to a full container"],
+    "description": "Child arranges a series of shaker containers in order from quietest to loudest by ear alone, without looking inside.",
+    "steps": [
+      "Fill each container with a different amount of the same material, unmarked.",
+      "Shake all containers once to get a general sense of the range.",
+      "Place the quietest-sounding container on the far left.",
+      "Continue adding containers in order, comparing each new one against those already placed.",
+      "Open all containers at the end to check the sequence against the actual amounts."
+    ],
+    "principle": "Grading by a single attribute across a whole series, rather than just matching pairs, is a more demanding form of classification that lays groundwork for the comparative reasoning used in math and science.",
+    "adaptDown": "A 1st grader can grade just 3-4 containers with a bigger difference in fill amount between each one.",
+    "tags": ["auditory discrimination", "classification", "sensorial", "grading", "concentration"]
+  },
+  {
+    "id": "sensorial-both-smell-jar-matching",
+    "title": "Smell Jar Matching",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "both",
+    "duration": "10 min",
+    "materials": ["Small opaque jars with lids (or cotton balls in film canisters)", "Pairs of scented items: cinnamon, coffee, lemon peel, mint, vanilla"],
+    "description": "Child sniffs paired jars and matches the two that share the same scent, working by smell alone.",
+    "steps": [
+      "Prepare pairs of jars, each pair holding the same scent.",
+      "Mix the jars on a tray and have the child close their eyes or use a blindfold.",
+      "Open one jar, take a gentle sniff, then try another to compare.",
+      "Set aside matched pairs and continue until all are matched.",
+      "Reveal what was in each jar and talk about which scents were easy or hard to identify."
+    ],
+    "principle": "The sense of smell is closely tied to memory, and naming and comparing scents deliberately builds a child's sensory vocabulary and attentiveness to a sense that's often overlooked.",
+    "adaptUp": "A 3rd grader can try grading similar scents by intensity (light to strong) rather than just matching identical pairs.",
+    "adaptDown": "A 1st grader can work with just 3 very distinct pairs, like coffee, lemon, and mint.",
+    "tags": ["olfactory sense", "sensorial", "matching", "vocabulary"]
+  },
+  {
+    "id": "sensorial-1st-taste-testing-basic-tastes",
+    "title": "Blindfolded Basic Taste Testing",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "1st",
+    "duration": "10-15 min",
+    "materials": ["Small tastes of sweet (fruit), sour (lemon), salty (pretzel), and bitter (dark chocolate or plain tea) foods", "Small cups", "Blindfold (optional)", "Water for rinsing between tastes"],
+    "description": "Child tastes small samples with eyes closed and names which basic taste category each one belongs to.",
+    "steps": [
+      "Set out small labeled cups of each taste sample, hidden from the child's view.",
+      "Have the child close their eyes or wear a blindfold before each taste.",
+      "Offer one small taste at a time and ask them to name the taste category: sweet, sour, salty, or bitter.",
+      "Have them sip water to reset their palate between tastes.",
+      "Reveal the food after each guess and talk about other foods with that same taste."
+    ],
+    "principle": "Naming and sorting sensations into categories is an early form of classification, and slowing down to notice taste deliberately builds body awareness and vocabulary a child rarely practices during regular meals.",
+    "adaptUp": "A 3rd grader can try distinguishing more subtle tastes, like comparing two different sour foods, or naming a fifth category, umami.",
+    "tags": ["taste", "sensorial", "classification", "vocabulary", "body awareness"]
+  },
+  {
+    "id": "sensorial-3rd-baric-weight-grading",
+    "title": "Grading Objects by Weight",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "3rd",
+    "duration": "15 min",
+    "materials": ["5-6 same-sized small boxes or blocks filled with different amounts of sand, rice, or washers", "Blindfold (optional)"],
+    "description": "Child holds same-sized blocks that differ only in weight and arranges them in order from lightest to heaviest using their palms alone.",
+    "steps": [
+      "Prepare blocks that look identical but are filled to different weights.",
+      "Have the child hold two blocks, one in each palm, and compare which feels heavier.",
+      "Set the heavier one aside and continue comparing the rest pairwise.",
+      "Arrange all blocks in a row from lightest to heaviest based on feel.",
+      "Check the order using a kitchen scale to see how accurate the grading was."
+    ],
+    "principle": "Because the blocks look identical, the child must rely entirely on the baric sense — weight perception through the muscles — which sharpens body-based judgment independent of visual cues, and checking against a scale builds a habit of verifying one's own conclusions.",
+    "adaptDown": "A 1st grader can start with just 3 blocks with a bigger, more obvious weight difference between each.",
+    "tags": ["baric sense", "sensorial", "grading", "classification", "self-correction"]
+  },
+  {
+    "id": "sensorial-both-thermic-temperature-touch",
+    "title": "Ordering Bowls by Temperature",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "both",
+    "duration": "10 min",
+    "materials": ["4-5 small bowls of water at different temperatures (cold, cool, room temp, warm, warm-not-hot)", "Towel"],
+    "description": "Child touches a series of water bowls with fingertips and arranges them in order from coldest to warmest, without seeing a thermometer.",
+    "steps": [
+      "Fill each bowl with water at a clearly different temperature, keeping hot water safely lukewarm at most.",
+      "Mix the bowls out of order on a tray.",
+      "Have the child dip a finger into each bowl briefly, drying it with the towel between each.",
+      "Arrange the bowls in a row from coldest to warmest based on feel.",
+      "Check the order with a kitchen thermometer to confirm accuracy."
+    ],
+    "principle": "Isolating temperature as a single variable to compare and order builds the thermic sense and reinforces that our bodies can measure and compare the physical world with real precision, not just guesswork.",
+    "adaptUp": "A 3rd grader can work with more bowls and smaller temperature differences for a finer discrimination challenge.",
+    "adaptDown": "A 1st grader can start with just 3 bowls with very distinct temperatures: cold, room temp, and warm.",
+    "tags": ["thermic sense", "sensorial", "grading", "temperature", "self-correction"]
+  },
+  {
+    "id": "sensorial-both-geometric-solids-sorting",
+    "title": "Matching Geometric Solids to Real Objects",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "both",
+    "duration": "15-20 min",
+    "materials": ["Set of geometric solid shapes (sphere, cube, cone, cylinder, pyramid) or household stand-ins (ball, dice, ice cream cone, can, box)", "A collection of everyday objects around the house"],
+    "description": "Child identifies the geometric solid that matches the shape of everyday household objects and groups objects by shared shape.",
+    "steps": [
+      "Lay out the geometric solids and name each one together.",
+      "Send the child on a hunt around the house to find 2-3 objects matching each solid's shape.",
+      "Group the found objects next to their matching solid.",
+      "Discuss which solids roll, which stack, and which do both, and why.",
+      "Sort the solids into a second grouping based on that rolling/stacking property."
+    ],
+    "principle": "Connecting an abstract geometric form to concrete, familiar objects builds the visual and spatial discrimination that later supports geometry, while sorting by a second property (rolls vs. stacks) practices multi-attribute classification.",
+    "adaptUp": "A 3rd grader can classify the solids further by counting faces, edges, and vertices on each one.",
+    "adaptDown": "A 1st grader can focus on just matching shape to object without the rolling/stacking sort.",
+    "tags": ["geometry", "classification", "sensorial", "spatial reasoning", "sorting"]
+  },
+  {
+    "id": "sensorial-1st-color-matching-paint-chips",
+    "title": "Color Matching with Paint Chips",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "1st",
+    "duration": "10 min",
+    "materials": ["Paint sample chips from a hardware store, in matching pairs of solid colors", "Small tray or envelope to hold them"],
+    "description": "Child matches pairs of identical paint chip colors, sharpening the ability to distinguish and name close color shades.",
+    "steps": [
+      "Prepare pairs of identical color paint chips and mix them face-up on a tray.",
+      "Have the child pick one chip and scan the tray to find its exact match.",
+      "Set matched pairs aside in a row.",
+      "Continue until every chip has found its pair.",
+      "Name the colors together, including any that are hard to describe."
+    ],
+    "principle": "Precise color matching trains the eye to notice fine visual differences, a discrimination skill that carries over into art, reading small print, and noticing detail generally.",
+    "adaptUp": "A 3rd grader is ready to grade a single color family from lightest to darkest instead of just matching identical pairs.",
+    "tags": ["visual discrimination", "color", "sensorial", "matching", "vocabulary"]
+  },
+  {
+    "id": "sensorial-3rd-color-gradient-ordering",
+    "title": "Grading a Color Family Light to Dark",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "3rd",
+    "duration": "15 min",
+    "materials": ["Paint sample strips showing 6-9 shades within one color family (e.g., blues from pale to navy)", "Scissors to cut strips into individual chips"],
+    "description": "Child cuts a color gradient strip into individual chips, shuffles them, and reorders them from lightest to darkest shade by eye.",
+    "steps": [
+      "Cut a paint strip into individual color chips and mix them out of order.",
+      "Find the lightest and darkest chips first as anchor points.",
+      "Place the remaining chips in between, comparing each new chip to its neighbors.",
+      "Check the final order against the original uncut strip.",
+      "Try a second color family and see if the task gets easier with practice."
+    ],
+    "principle": "Ordering many similar values along a single gradient, rather than only matching pairs, demands finer visual discrimination and prepares the child for comparative, ordinal thinking used in measurement and math.",
+    "adaptDown": "A 1st grader can grade a shorter, higher-contrast strip of just 4-5 shades.",
+    "tags": ["visual discrimination", "color", "sensorial", "grading", "classification"]
+  },
+  {
+    "id": "sensorial-both-nature-specimen-sorting",
+    "title": "Sorting and Classifying Nature Specimens",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "both",
+    "duration": "20-30 min",
+    "materials": ["Collected leaves, rocks, shells, or seed pods from a walk", "Small trays or sorting mats", "Magnifying glass (optional)"],
+    "description": "Child collects natural specimens on a walk, then sorts them into groups based on a shared physical attribute they choose.",
+    "steps": [
+      "Take a short walk and collect 10-15 specimens, like leaves or rocks.",
+      "Spread the collection out and choose one attribute to sort by first, such as size or color.",
+      "Group the specimens into piles based on that attribute.",
+      "Re-sort the same collection using a different attribute, like shape or texture.",
+      "Use a magnifying glass to look closer at one specimen from each group and note details."
+    ],
+    "principle": "Sorting the same set of real objects by different attributes shows a child that classification isn't fixed — the same items can belong to different groups depending on which quality you focus on, a key concept for later scientific thinking.",
+    "adaptUp": "A 3rd grader can build a nested classification, sorting first by one broad category and then by a finer sub-category within each group.",
+    "adaptDown": "A 1st grader can focus on a single, simple sort, like color, without adding a second re-sort.",
+    "tags": ["classification", "nature", "sensorial", "observation", "sorting"]
+  },
+  {
+    "id": "sensorial-both-texture-fabric-matching",
+    "title": "Texture Fabric Matching by Touch",
+    "category": "practical-life",
+    "subject": "Sensorial",
+    "gradeBand": "both",
+    "duration": "10-15 min",
+    "materials": ["Pairs of fabric swatches with distinct textures (velvet, burlap, silk, corduroy, felt)", "Blindfold (optional)"],
+    "description": "Child feels fabric swatches with eyes closed and matches pairs by texture alone, without seeing color or pattern.",
+    "steps": [
+      "Cut or gather fabric into matching pairs of swatches with clearly different textures.",
+      "Mix all swatches on a tray and have the child close their eyes or wear a blindfold.",
+      "Have them feel one swatch, then compare it to others to find its match.",
+      "Set matched pairs aside and continue until all pairs are found.",
+      "Open eyes at the end to check the matches and discuss texture words: rough, smooth, bumpy, soft."
+    ],
+    "principle": "Removing sight forces the child to rely purely on tactile discrimination, refining the sense of touch and building a vocabulary for describing texture precisely rather than vaguely.",
+    "adaptUp": "A 3rd grader can try grading swatches from roughest to smoothest instead of just matching pairs.",
+    "adaptDown": "A 1st grader can start with just 3-4 pairs with very distinct textures.",
+    "tags": ["tactile sense", "sensorial", "matching", "vocabulary", "texture"]
+  }
+]

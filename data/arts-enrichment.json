@@ -1,0 +1,633 @@
+[
+  {
+    "id": "arts-1st-wet-on-wet-watercolor",
+    "title": "Wet-on-Wet Watercolor Sky",
+    "category": "arts-enrichment",
+    "subject": "Art",
+    "gradeBand": "1st",
+    "duration": "20-30 min",
+    "materials": ["Watercolor paper", "Round watercolor brush", "Tray of watercolor paint cakes", "Cup of water", "Sponge or paper towel"],
+    "description": "A free-exploration watercolor technique where the paper is wetted first so colors bloom and blend on their own, building comfort with unpredictable, process-focused art.",
+    "steps": [
+      "Tape or clip watercolor paper to a board and brush a clean layer of water evenly over the whole sheet.",
+      "While the paper is still shiny-wet, touch a loaded brush of one color to the paper and watch it spread.",
+      "Add a second and third color nearby and let them bleed into each other without blending with the brush.",
+      "Notice together where colors mix into new colors and name the new colors that appear.",
+      "Let the paper dry flat and talk about which color moved the farthest."
+    ],
+    "principle": "Montessori art favors process over product for young children; wet-on-wet removes the pressure of controlling lines and lets the child focus purely on sensory cause-and-effect, building comfort with color and unpredictability.",
+    "adaptUp": "For a 3rd grader, request a specific color-mixing outcome, like making the paper turn green, to add an experimental design layer.",
+    "tags": ["fine motor", "color exploration", "process art", "sensory"]
+  },
+  {
+    "id": "arts-3rd-watercolor-color-mixing",
+    "title": "Primary Color Mixing Study",
+    "category": "arts-enrichment",
+    "subject": "Art",
+    "gradeBand": "3rd",
+    "duration": "30-40 min",
+    "materials": ["Watercolor paper", "Watercolor paints (red, yellow, blue only)", "Two brushes", "Water cup", "Mixing palette or plate", "Pencil"],
+    "description": "A guided watercolor exercise where the child mixes only the three primary colors to discover how secondary and tertiary colors are made, then records the results.",
+    "steps": [
+      "Lightly pencil a grid of 9-12 small squares on the paper.",
+      "Paint the first three squares in pure red, yellow, and blue.",
+      "Mix two primaries together on the palette and paint the result in a new square, labeling the ratio used (e.g. '2 blue + 1 yellow').",
+      "Continue mixing new combinations, adding more water to test lighter tints.",
+      "Compare the finished grid to a printed color wheel and discuss which mixes matched."
+    ],
+    "principle": "Discovering color relationships through direct manipulation rather than being told the rules builds real understanding of color theory, reflecting the Montessori idea that knowledge gained through the hands is retained more deeply than knowledge given verbally.",
+    "adaptDown": "A 1st grader can do the same mixing without the labeling step, simply naming the new color made.",
+    "tags": ["color theory", "fine motor", "experimentation", "art"]
+  },
+  {
+    "id": "arts-1st-clay-pinch-pot",
+    "title": "Clay Pinch Pot",
+    "category": "arts-enrichment",
+    "subject": "Art",
+    "gradeBand": "1st",
+    "duration": "25-35 min",
+    "materials": ["Ball of air-dry or earthenware clay", "Small bowl of water", "Wooden tool or dull pencil for texture", "Canvas mat or board to work on"],
+    "description": "A hands-on introduction to pottery where a ball of clay is shaped into a small bowl using only the thumbs and fingers, no tools required.",
+    "steps": [
+      "Roll a fist-sized ball of clay between both palms until smooth.",
+      "Push both thumbs into the center of the ball, stopping before reaching the bottom.",
+      "Pinch the walls gently between thumb and fingers, rotating the pot a little with each pinch to keep the walls even.",
+      "Smooth the rim with a wet finger and add texture with a tool if desired.",
+      "Set the pot on a board to dry, checking on it over the next few days."
+    ],
+    "principle": "Pinching clay directly develops the same finger muscles and pincer grip used in handwriting, while the slow, repeatable motion supports concentration in the Montessori sense of purposeful, self-correcting work.",
+    "adaptUp": "A 3rd grader can add a coiled rim or handle to the same pinch pot for a more advanced construction.",
+    "tags": ["fine motor", "sculpture", "concentration", "hand strength"]
+  },
+  {
+    "id": "arts-3rd-clay-coil-pot",
+    "title": "Coil-Built Clay Vessel",
+    "category": "arts-enrichment",
+    "subject": "Art",
+    "gradeBand": "3rd",
+    "duration": "40-50 min",
+    "materials": ["Air-dry or earthenware clay", "Small bowl of water", "Rolling surface", "Wooden clay tool", "Toothpick for scoring"],
+    "description": "A step-up pottery technique where ropes of rolled clay are stacked and blended to build the walls of a bowl or vase, a technique used across many world pottery traditions.",
+    "steps": [
+      "Flatten a small clay disc for the base of the pot.",
+      "Roll a piece of clay between flat palms into a long, even rope about the thickness of a finger.",
+      "Score the base and the bottom of the coil with a toothpick, add a little water, and press the coil onto the base edge.",
+      "Continue coiling rope on top of rope, blending each seam smoothly with wet fingers inside and out as the walls rise.",
+      "Smooth the final surface, add texture if desired, and let the piece dry slowly to avoid cracking."
+    ],
+    "principle": "Coil building requires planning several steps ahead and sustained fine-motor control, matching the elementary child's growing capacity for longer, sequenced work and delayed gratification while the piece dries.",
+    "adaptDown": "A 1st grader can build a simplified two- or three-coil rim on top of a plain pinch pot instead of coiling the entire vessel.",
+    "tags": ["fine motor", "sculpture", "sequencing", "cultural exposure"]
+  },
+  {
+    "id": "arts-1st-torn-paper-collage",
+    "title": "Torn Paper Landscape Collage",
+    "category": "arts-enrichment",
+    "subject": "Art",
+    "gradeBand": "1st",
+    "duration": "20-30 min",
+    "materials": ["Assorted colored paper or old magazines", "Glue stick", "Piece of cardstock or cardboard as the base", "Small tray to hold torn scraps"],
+    "description": "A simple collage activity where paper is torn by hand into shapes and arranged into a landscape or scene, building hand strength before scissors are introduced.",
+    "steps": [
+      "Choose 3-4 paper colors for sky, ground, water, or other landscape elements.",
+      "Tear the paper into rough shapes using thumb and forefinger of both hands, working slowly along an imaginary line.",
+      "Arrange the torn pieces on the base without gluing first, moving them around to plan the scene.",
+      "Glue each piece down once the arrangement feels finished.",
+      "Add small torn details like a sun, tree, or clouds on top."
+    ],
+    "principle": "Tearing paper strengthens the same pincer grasp and two-handed coordination that Montessori practical life work targets, while the open-ended composition builds confidence in making independent creative choices.",
+    "adaptUp": "A 3rd grader can tear smaller, more controlled shapes to build a scene with more detail, or add a background story to the landscape.",
+    "tags": ["fine motor", "collage", "independence", "creative expression"]
+  },
+  {
+    "id": "arts-3rd-tissue-paper-mosaic",
+    "title": "Tissue Paper Mosaic",
+    "category": "arts-enrichment",
+    "subject": "Art",
+    "gradeBand": "3rd",
+    "duration": "30-40 min",
+    "materials": ["Colored tissue paper cut into small squares", "White glue diluted with a little water", "Paintbrush", "Cardstock or canvas board", "Pencil for outline"],
+    "description": "A mosaic-style project where small squares of tissue paper are layered and glued onto a penciled outline, letting colors overlap to create shading and depth.",
+    "steps": [
+      "Lightly sketch a simple shape or design (an animal, flower, or geometric pattern) onto the cardstock.",
+      "Sort tissue squares by color family into small piles.",
+      "Brush a thin layer of diluted glue onto a small section of the outline.",
+      "Press tissue squares onto the wet glue, slightly overlapping the edges, and brush another light layer of glue over the top to seal.",
+      "Repeat section by section until the whole design is filled in, then let it dry flat."
+    ],
+    "principle": "Working section by section toward a planned design builds the elementary child's capacity for sustained, multi-step projects, while overlapping translucent color reinforces color-mixing concepts learned in painting.",
+    "adaptDown": "A 1st grader can fill in a large, simple pre-drawn shape with tissue squares without worrying about color layering.",
+    "tags": ["fine motor", "color theory", "mosaic", "patience"]
+  },
+  {
+    "id": "arts-both-artist-study-observation",
+    "title": "Meet the Artist: Observation & Response",
+    "category": "arts-enrichment",
+    "subject": "Art",
+    "gradeBand": "both",
+    "duration": "25-35 min",
+    "materials": ["Print or book of a famous painting", "Drawing paper", "Pencils or crayons", "Index card for notes"],
+    "description": "A rotating study of one artist or painting per week where the children look closely, discuss what they notice, then create their own piece inspired by the style.",
+    "steps": [
+      "Hang or prop the chosen painting at the children's eye level and look at it silently together for a full minute.",
+      "Take turns naming what is noticed: colors, shapes, mood, subject, or brushstrokes.",
+      "Share a short, simple fact about the artist or the painting's story.",
+      "Each child creates their own drawing or painting inspired by one element of the piece (its colors, its subject, or its technique).",
+      "Display both the print and the children's work side by side."
+    ],
+    "principle": "Regular exposure to real artwork at child height, a hallmark of Montessori environments, builds an internalized sense of beauty and visual vocabulary, while responding through their own art lets each child engage at their own developmental level.",
+    "adaptUp": "A 3rd grader can research and present one fact about the artist's life or era before drawing.",
+    "adaptDown": "A 1st grader can simply point out favorite colors and shapes rather than analyzing technique.",
+    "tags": ["art appreciation", "cultural exposure", "observation", "creative expression"]
+  },
+  {
+    "id": "arts-both-stick-weaving-yarn",
+    "title": "Y-Stick Weaving",
+    "category": "arts-enrichment",
+    "subject": "Art",
+    "gradeBand": "both",
+    "duration": "30-40 min",
+    "materials": ["A forked or Y-shaped stick from a walk (or a notched cardboard loom)", "Several colors of yarn", "Scissors", "Tape"],
+    "description": "A simple fiber-arts weaving project using a forked stick as a natural loom, teaching the over-under pattern that is the foundation of all weaving.",
+    "steps": [
+      "Find a Y-shaped stick on a walk, or notch a piece of cardboard to act as a loom.",
+      "Tie one end of yarn to the top of the stick and wrap it back and forth across the fork to create vertical warp threads.",
+      "Tie a new color of yarn to one side and weave it over-under-over across the warp threads, pushing each row snug.",
+      "Switch colors every few rows to build a pattern, or use one color throughout for a simpler piece.",
+      "Tie off the yarn at the end and trim any loose ends to finish."
+    ],
+    "principle": "The repetitive over-under motion of weaving builds fine motor control, patience, and pattern recognition, and using a found natural object as the loom ties the craft to real-world materials the way Montessori practical life work favors real tools over toys.",
+    "adaptUp": "A 3rd grader can plan a repeating color pattern in advance and try to follow it exactly.",
+    "adaptDown": "A 1st grader can weave with just one or two colors and looser rows.",
+    "tags": ["fine motor", "fiber arts", "pattern", "patience"]
+  },
+  {
+    "id": "arts-both-chalk-pastel-blending",
+    "title": "Chalk Pastel Blending Study",
+    "category": "arts-enrichment",
+    "subject": "Art",
+    "gradeBand": "both",
+    "duration": "20-30 min",
+    "materials": ["Soft chalk pastels", "Black or dark construction paper", "Cotton balls or tissue for blending", "Optional fixative spray (adult-applied)"],
+    "description": "A guided exploration of blending chalk pastel colors with fingers or a cotton ball to create smooth gradients, often used to draw skies, sunsets, or simple landscapes.",
+    "steps": [
+      "Choose two or three pastel colors that sit next to each other on the color wheel (like yellow, orange, and red for a sunset).",
+      "Draw a horizon line across the dark paper to divide sky from ground.",
+      "Apply the lightest color first in loose strokes, then layer the next color just above or below it.",
+      "Blend where the colors meet using a fingertip or cotton ball in small circular motions until the transition looks smooth.",
+      "Add a simple silhouette (trees, hills, or a skyline) in solid black chalk or crayon on top."
+    ],
+    "principle": "Blending pastels by hand gives immediate tactile feedback on how colors transition into each other, reinforcing color theory concepts while building fine motor pressure control in a low-stakes, forgiving medium.",
+    "adaptUp": "A 3rd grader can attempt a full gradient sky with four or more blended colors.",
+    "adaptDown": "A 1st grader can blend just two colors into one simple gradient strip.",
+    "tags": ["color theory", "fine motor", "blending", "creative expression"]
+  },
+  {
+    "id": "arts-both-rhythm-sticks-steady-beat",
+    "title": "Rhythm Sticks & Steady Beat",
+    "category": "arts-enrichment",
+    "subject": "Music",
+    "gradeBand": "both",
+    "duration": "15-20 min",
+    "materials": ["Two rhythm sticks or wooden dowels per child", "A song with a clear, steady beat (recorded or sung)"],
+    "description": "A tactile introduction to keeping a steady beat by tapping rhythm sticks together along with music, a foundational skill for both music and reading fluency.",
+    "steps": [
+      "Sit facing each other and start in 'resting position' with sticks in laps.",
+      "Play a familiar song and tap the sticks together on every beat, counting out loud at first.",
+      "Try tapping only on the strong beats (1 and 3) while clapping the in-between beats.",
+      "Take turns being the leader, tapping a short pattern for the other person to echo back.",
+      "Finish with a favorite song, tapping along start to finish without stopping."
+    ],
+    "principle": "Steady beat is a pre-literacy and pre-math skill; the physical act of tapping in time builds internal timing and bilateral coordination that later supports reading fluency and rhythm notation.",
+    "adaptUp": "A 3rd grader can layer in a second rhythm pattern, tapping every beat while an adult claps every other beat, to practice independence between hands and ears.",
+    "adaptDown": "A 1st grader can simply tap along on every beat without the echo game.",
+    "tags": ["rhythm", "coordination", "bilateral coordination", "music foundations"]
+  },
+  {
+    "id": "arts-1st-echo-clapping-rhythm",
+    "title": "Echo Clapping Games",
+    "category": "arts-enrichment",
+    "subject": "Music",
+    "gradeBand": "1st",
+    "duration": "10-15 min",
+    "materials": ["No materials needed (just hands)"],
+    "description": "A call-and-response clapping game where the child listens to a short rhythm and claps it back, sharpening listening skills and rhythmic memory.",
+    "steps": [
+      "Clap a very simple two- or three-beat pattern and ask the child to clap it back exactly.",
+      "Gradually make patterns a little longer or add a stomp or snap into the mix.",
+      "Switch roles so the child claps a pattern for the adult to echo.",
+      "Try clapping the rhythm of a familiar name or word and guessing what word it spells.",
+      "End with a favorite silly pattern repeated a few times together."
+    ],
+    "principle": "Echo games build auditory memory and rhythmic discrimination with no materials required, meeting the young child's need for immediate, playful repetition while strengthening the listening skills that underlie later musical notation.",
+    "adaptUp": "Try clapping rhythms of full sentences or multi-syllable words for a 3rd grader.",
+    "tags": ["rhythm", "listening skills", "memory", "music foundations"]
+  },
+  {
+    "id": "arts-3rd-simple-rhythm-notation",
+    "title": "Reading & Writing Simple Rhythms",
+    "category": "arts-enrichment",
+    "subject": "Music",
+    "gradeBand": "3rd",
+    "duration": "25-30 min",
+    "materials": ["Paper with blank measures drawn (4 boxes per line)", "Pencil", "Rhythm sticks or a drum"],
+    "description": "An introduction to reading and writing basic rhythm notation using taps and rests, bridging the gap between playing rhythms and reading them on a page.",
+    "steps": [
+      "Introduce a simple tap symbol and a rest symbol as easy shapes to draw.",
+      "Clap or tap a four-beat pattern together, then draw the symbols that match what was played.",
+      "Swap roles: the child draws a four-beat pattern of taps and rests, and the adult claps exactly what is written.",
+      "Try playing the written pattern on rhythm sticks or a drum instead of clapping.",
+      "Combine two written patterns end to end and perform the full eight-beat sequence."
+    ],
+    "principle": "Translating a physical rhythm into a written symbol and back again builds the same encoding and decoding skill used in reading, matching the elementary child's developmental readiness for abstract symbols after a foundation of concrete, physical experience.",
+    "adaptDown": "A 1st grader can play the notation game with pictures, like a drum icon for a tap and a blank space for silence, instead of formal notation symbols.",
+    "tags": ["rhythm", "notation", "reading skills", "sequencing"]
+  },
+  {
+    "id": "arts-both-world-instrument-exploration",
+    "title": "Instruments Around the World",
+    "category": "arts-enrichment",
+    "subject": "Music",
+    "gradeBand": "both",
+    "duration": "20-30 min",
+    "materials": ["A world map or globe", "A recording or video of a traditional instrument (kalimba, gamelan, djembe, etc.)", "The instrument itself if available, or a homemade substitute"],
+    "description": "A short cultural-geography and music activity where the family picks a country, listens to one of its traditional instruments, and locates the country on a map.",
+    "steps": [
+      "Choose a country you're curious about and find it together on the map or globe.",
+      "Watch or listen to a short video of a traditional instrument from that region being played.",
+      "Talk about what the instrument is made of and how it's played (plucked, struck, blown, shaken).",
+      "If you have a similar instrument or household substitute, try playing a simple pattern on it.",
+      "Add a pin or sticker to the map to mark the country and instrument you explored."
+    ],
+    "principle": "Connecting music to geography and culture reflects the Montessori 'cosmic education' approach of showing children how humans around the world solve the same problem, making music, in different, beautiful ways.",
+    "adaptUp": "A 3rd grader can research and briefly present one more fact about the instrument's history or role in its culture.",
+    "adaptDown": "A 1st grader can focus on simply listening and pointing out how the instrument's sound differs from familiar instruments at home.",
+    "tags": ["cultural exposure", "geography", "listening skills", "world music"]
+  },
+  {
+    "id": "arts-1st-homemade-shaker-instruments",
+    "title": "Make-Your-Own Shaker Instrument",
+    "category": "arts-enrichment",
+    "subject": "Music",
+    "gradeBand": "1st",
+    "duration": "20-25 min",
+    "materials": ["Empty plastic bottle or container with lid", "Dry rice, beans, or beads", "Tape", "Stickers or markers to decorate"],
+    "description": "A simple instrument-making project where a child fills, seals, and decorates their own shaker, then experiments with the different sounds various fillings make.",
+    "steps": [
+      "Choose a filling (rice, beans, or beads) and pour a small handful into the container.",
+      "Secure the lid tightly and tape around the edge for safety.",
+      "Shake it and describe the sound: is it soft, loud, sharp, rattly?",
+      "Make a second shaker with a different filling and compare the two sounds side by side.",
+      "Decorate the shakers and use them to keep the beat along with a favorite song."
+    ],
+    "principle": "Building the instrument before playing it lets the child connect cause (what's inside) with effect (the sound produced), an experiential activity in the Montessori tradition of learning through making rather than being told.",
+    "adaptUp": "A 3rd grader can test and record which filling produces the loudest versus the softest sound in a simple comparison chart.",
+    "tags": ["fine motor", "sound exploration", "making", "independence"]
+  },
+  {
+    "id": "arts-3rd-composing-simple-melody",
+    "title": "Compose a Four-Note Melody",
+    "category": "arts-enrichment",
+    "subject": "Music",
+    "gradeBand": "3rd",
+    "duration": "25-35 min",
+    "materials": ["Xylophone or glockenspiel (or a piano/keyboard)", "Paper and pencil", "Colored stickers or dots (optional, to mark notes)"],
+    "description": "A beginning composition activity where the child chooses four notes and arranges them into a short original melody, then plays and records it.",
+    "steps": [
+      "Pick four notes on the xylophone (for example C, D, E, G) and play each one to hear how it sounds.",
+      "Experiment with different orders of the four notes until a pattern feels pleasing.",
+      "Write down the chosen order using letters or colored dots as a simple notation.",
+      "Practice playing the melody until it can be repeated the same way twice in a row.",
+      "Perform the finished melody for the family, or record it to listen back to."
+    ],
+    "principle": "Composing rather than only performing gives the child ownership over the creative process, and choosing among a limited set of notes rather than all twelve makes the open-ended task achievable, matching the Montessori principle of controlled choice within freedom.",
+    "adaptDown": "A 1st grader can compose using just two or three notes and doesn't need to write it down.",
+    "tags": ["composition", "creative expression", "fine motor", "music foundations"]
+  },
+  {
+    "id": "arts-both-active-listening-response",
+    "title": "Active Listening & Musical Response",
+    "category": "arts-enrichment",
+    "subject": "Music",
+    "gradeBand": "both",
+    "duration": "15-25 min",
+    "materials": ["A recording of one instrumental piece (classical, jazz, or world music)", "Paper and crayons or markers"],
+    "description": "A focused listening activity where the child listens to one piece of instrumental music with eyes closed, then draws or describes what the music made them imagine.",
+    "steps": [
+      "Sit or lie down comfortably and close your eyes while the piece plays once through without talking.",
+      "Afterward, describe the music together: was it fast or slow, happy or spooky, loud or soft?",
+      "Play the piece a second time while drawing whatever images or colors the music brings to mind.",
+      "Share the drawings and talk about why certain colors or shapes were chosen.",
+      "Look up one fact about the composer or the style of music together."
+    ],
+    "principle": "Active listening without a visual distraction trains sustained auditory attention, and translating sound into a visual response honors multiple ways children process and express understanding, a core unschooling value of following the child's natural mode of expression.",
+    "adaptUp": "A 3rd grader can try naming the instruments they hear in the piece.",
+    "adaptDown": "A 1st grader can simply move or dance to the music instead of drawing.",
+    "tags": ["listening skills", "creative expression", "music appreciation", "focus"]
+  },
+  {
+    "id": "arts-both-morning-yoga-sequence",
+    "title": "Morning Yoga Sequence",
+    "category": "arts-enrichment",
+    "subject": "Movement & PE",
+    "gradeBand": "both",
+    "duration": "15-20 min",
+    "materials": ["Yoga mat or soft rug", "Quiet space", "Optional printed yoga pose cards"],
+    "description": "A short sequence of simple, child-friendly yoga poses done together each morning to build body awareness, balance, and a calm start to the day.",
+    "steps": [
+      "Start seated cross-legged with three slow, deep breaths together.",
+      "Move through a simple sequence: mountain pose, tree pose (balance on one foot), downward dog, cat-cow stretch, and child's pose.",
+      "Hold each pose for 3-5 breaths, encouraging steady balance rather than speed.",
+      "Let the older child lead a pose of their choice for the younger one to follow.",
+      "End lying flat on the back for a minute of quiet stillness before moving on with the day."
+    ],
+    "principle": "Yoga builds proprioception, balance, and self-regulation, giving children tools to notice and calm their own bodies, which aligns with the Montessori goal of independence and self-control developed through the body rather than through adult correction.",
+    "adaptUp": "A 3rd grader can hold balance poses longer and try more advanced variations like warrior pose or a longer flow.",
+    "adaptDown": "A 1st grader can skip holding poses for a full count and just move through the shapes playfully.",
+    "tags": ["balance", "body awareness", "self-regulation", "flexibility"]
+  },
+  {
+    "id": "arts-1st-animal-walk-obstacle-course",
+    "title": "Animal Walk Obstacle Course",
+    "category": "arts-enrichment",
+    "subject": "Movement & PE",
+    "gradeBand": "1st",
+    "duration": "20-30 min",
+    "materials": ["Pillows or cushions", "Painter's tape or a jump rope", "Chairs", "Open indoor or outdoor space"],
+    "description": "A playful obstacle course where each station is crossed using a different animal movement, building strength, coordination, and imaginative play at once.",
+    "steps": [
+      "Set up 4-5 stations: pillows to hop over like a frog, a taped line to walk like a tightrope-walking cat, a chair to crawl under like a bear, and open space to gallop like a horse.",
+      "Demonstrate each animal movement once before starting the course.",
+      "Move through the course together, calling out the animal at each station.",
+      "Time a run-through and try to beat the time on a second attempt.",
+      "Let the child rearrange or invent a new station for the next round."
+    ],
+    "principle": "Animal movements naturally engage large muscle groups and cross-body coordination while imaginative play keeps a young child intrinsically motivated, reflecting the unschooling principle that learning sticks best when wrapped in play the child chooses to repeat.",
+    "adaptUp": "A 3rd grader can add more stations or introduce a rule requiring a different animal movement at each one without repeats.",
+    "tags": ["gross motor", "coordination", "imaginative play", "strength"]
+  },
+  {
+    "id": "arts-3rd-timed-obstacle-course-challenge",
+    "title": "Timed Obstacle Course Challenge",
+    "category": "arts-enrichment",
+    "subject": "Movement & PE",
+    "gradeBand": "3rd",
+    "duration": "25-35 min",
+    "materials": ["Stopwatch or phone timer", "Jump rope", "Cones or household markers", "Pillows or low hurdles", "Chalk or tape for a balance line"],
+    "description": "A self-designed obstacle course with a timed component where the child plans the layout, sets a personal best, and tries to beat their own record.",
+    "steps": [
+      "Design the course layout together, including at least five different challenges: a jump rope station, a balance line, a crawl-under, weaving between cones, and a sprint finish.",
+      "Walk through the course once slowly to check safety and flow.",
+      "Run the course while timed, recording the result.",
+      "Adjust one station to make it more challenging and run it again.",
+      "Track times across a few attempts on a simple chart to watch for improvement."
+    ],
+    "principle": "Designing and iterating on the course puts the child in charge of the challenge level, and tracking personal times against past performance rather than against a sibling builds intrinsic motivation and an early data-tracking habit.",
+    "adaptDown": "A 1st grader can run the same course untimed, focusing on completing each station successfully rather than speed.",
+    "tags": ["gross motor", "goal-setting", "coordination", "self-improvement"]
+  },
+  {
+    "id": "arts-both-cross-lateral-brain-gym",
+    "title": "Cross-Lateral Movement Games",
+    "category": "arts-enrichment",
+    "subject": "Movement & PE",
+    "gradeBand": "both",
+    "duration": "10-15 min",
+    "materials": ["Open floor space", "Optional upbeat music"],
+    "description": "A set of quick movement games where the arm and leg on opposite sides of the body move together, such as marching while touching elbow to opposite knee, to build coordination between the body's two sides.",
+    "steps": [
+      "Stand facing each other and march in place, touching the right elbow to the left knee, then the left elbow to the right knee.",
+      "Try 'cross-crawl' walking slowly across the room in the same pattern.",
+      "Speed it up to music once the pattern feels comfortable.",
+      "Add a variation: touch the opposite heel behind the back instead of the knee in front.",
+      "Cool down with a few slow, exaggerated cross-body reaches side to side."
+    ],
+    "principle": "Cross-lateral movement requires coordination between both sides of the body and brain, which many movement educators link to smoother integration of skills like reading and writing that also require both sides to cooperate.",
+    "adaptUp": "A 3rd grader can try the pattern while counting backward or reciting a times table to combine movement with mental work.",
+    "adaptDown": "A 1st grader can go slowly and simply focus on touching the correct opposite elbow and knee.",
+    "tags": ["coordination", "brain integration", "gross motor", "focus"]
+  },
+  {
+    "id": "arts-1st-balance-beam-tape-line",
+    "title": "Taped-Line Balance Walk",
+    "category": "arts-enrichment",
+    "subject": "Movement & PE",
+    "gradeBand": "1st",
+    "duration": "10-15 min",
+    "materials": ["Painter's tape or string", "Flat floor", "Optional small beanbag"],
+    "description": "A simple balance activity where a straight or curvy line is taped on the floor for the child to walk along heel-to-toe, building core strength and body control.",
+    "steps": [
+      "Tape a straight line about six feet long on the floor.",
+      "Walk along the line heel-to-toe, arms out to the sides for balance.",
+      "Try walking backward along the line, then sideways.",
+      "Add a challenge by balancing a beanbag on one hand or on top of the head while walking.",
+      "Tape a curvy or zigzag line for a second round once the straight line feels easy."
+    ],
+    "principle": "Balance work along a line is a classic Montessori 'walking on the line' exercise that develops core stability, spatial awareness, and the self-control that comes from consciously coordinating movement.",
+    "adaptUp": "A 3rd grader can try the same walk with eyes closed for a few steps, or while dribbling a ball.",
+    "tags": ["balance", "core strength", "body awareness", "concentration"]
+  },
+  {
+    "id": "arts-3rd-jump-rope-skills-progression",
+    "title": "Jump Rope Skills Progression",
+    "category": "arts-enrichment",
+    "subject": "Movement & PE",
+    "gradeBand": "3rd",
+    "duration": "20-25 min",
+    "materials": ["A properly sized jump rope", "Open flat space", "Optional stopwatch"],
+    "description": "A structured practice session that builds jump rope skill step by step, from basic two-foot jumps to alternating footwork and speed jumps.",
+    "steps": [
+      "Warm up with 20 basic two-foot jumps, resetting if the rhythm breaks.",
+      "Practice alternating jumps, landing on one foot then the other.",
+      "Try 'high knees' jumps, bringing knees up higher with each jump.",
+      "Attempt a timed challenge: count how many consecutive jumps are possible in 30 seconds.",
+      "Finish by trying a simple trick, like crossing the arms on every third jump."
+    ],
+    "principle": "Jump rope builds cardiovascular endurance, timing, and rhythm simultaneously, and breaking the skill into a clear progression lets the child experience visible, self-paced mastery rather than an all-or-nothing goal.",
+    "adaptDown": "A 1st grader can practice just the basic two-foot jump and count how many in a row without the footwork variations.",
+    "tags": ["gross motor", "endurance", "rhythm", "self-improvement"]
+  },
+  {
+    "id": "arts-both-nature-walk-scavenger-hike",
+    "title": "Nature Walk Movement Scavenger Hunt",
+    "category": "arts-enrichment",
+    "subject": "Movement & PE",
+    "gradeBand": "both",
+    "duration": "30-45 min",
+    "materials": ["A simple scavenger hunt list (rocks, leaves, pinecones, etc.)", "Small bag or basket", "Comfortable walking shoes"],
+    "description": "An outdoor walk that combines sustained walking with a scavenger hunt, keeping both children moving over varied terrain while they search for items on a list.",
+    "steps": [
+      "Make a short list of 6-8 natural items to find (a smooth rock, a red leaf, a feather, a pinecone, etc.).",
+      "Walk a local trail or neighborhood loop, checking items off the list as they're spotted.",
+      "Vary the pace along the way: walk fast for a stretch, then slow down to look closely at something interesting.",
+      "Practice stepping over roots, balancing on a curb, or hopping over small puddles as they appear naturally.",
+      "Sort and talk about the found items once home, connecting back to any current nature or science interest."
+    ],
+    "principle": "Walking over uneven natural terrain builds balance and gross motor skill more richly than flat indoor floors, and following a self-directed interest turns exercise into an unschooling-style activity the child chooses to sustain.",
+    "adaptUp": "A 3rd grader can also track distance walked or time taken and note it in a simple nature journal.",
+    "adaptDown": "A 1st grader can carry a smaller list of 3-4 easier-to-spot items.",
+    "tags": ["gross motor", "outdoor exploration", "endurance", "nature study"]
+  },
+  {
+    "id": "arts-1st-spreading-slicing-soft-foods",
+    "title": "Spreading & Slicing Soft Foods",
+    "category": "arts-enrichment",
+    "subject": "Cooking & Life Skills",
+    "gradeBand": "1st",
+    "duration": "15-20 min",
+    "materials": ["Child-safe serrated knife (nylon or plastic)", "Soft foods to practice on (banana, avocado, soft cheese)", "Bread or crackers", "Small cutting board", "Butter knife for spreading"],
+    "description": "A foundational kitchen skill lesson where the child practices spreading soft toppings and slicing soft fruits with a child-safe knife, building the control needed for future cooking tasks.",
+    "steps": [
+      "Set up a small station with a cutting board, a child-safe knife, and a soft food like a banana.",
+      "Show how to hold the food steady with a 'claw' hand while slicing slowly with the other.",
+      "Practice cutting a banana into coins, then arrange them on a plate.",
+      "Practice spreading butter, cream cheese, or nut butter evenly onto bread or a cracker.",
+      "Enjoy the finished snack together as the natural reward for the work."
+    ],
+    "principle": "Real, purposeful kitchen tasks with real tools sized for small hands are core Montessori practical life work, building fine motor control, sequencing, and independence through activities that have a genuine, useful outcome.",
+    "adaptUp": "A 3rd grader can move on to slightly firmer foods like cooked potato or soft cooked carrot with the same knife.",
+    "tags": ["kitchen-skills", "fine motor", "independence", "practical life"]
+  },
+  {
+    "id": "arts-3rd-knife-skills-chopping-vegetables",
+    "title": "Knife Skills: Chopping Vegetables",
+    "category": "arts-enrichment",
+    "subject": "Cooking & Life Skills",
+    "gradeBand": "3rd",
+    "duration": "20-30 min",
+    "materials": ["Child-safe or supervised paring knife", "Cutting board", "Soft-to-firm vegetables (cucumber, mushroom, cooked carrot)", "Small bowl for collecting chopped pieces"],
+    "description": "A supervised progression from soft-food slicing to real chopping technique, teaching the 'claw grip' and rocking motion used in genuine knife work.",
+    "steps": [
+      "Review knife safety rules together: fingers curled under (the claw grip), knife tip stays down, walk slowly with a knife pointed at the floor.",
+      "Practice the claw grip holding a vegetable steady while making thin slices.",
+      "Demonstrate a rocking chop motion, guiding the knife tip to stay on the board while the back lifts and falls.",
+      "Chop a small pile of vegetables into even pieces for a salad or stir-fry the family will actually eat.",
+      "Clean and dry the knife and station together as part of the task, not an afterthought."
+    ],
+    "principle": "Elementary-age children are ready for real responsibility with real risk under supervision; mastering a genuine skill like knife work builds confidence and self-sufficiency that no play version can replicate, a hallmark of Montessori's follow-the-child's-readiness approach.",
+    "adaptDown": "A 1st grader can do the same task with a child-safe serrated knife on only soft, pre-softened foods.",
+    "tags": ["kitchen-skills", "knife-skills", "independence", "responsibility"]
+  },
+  {
+    "id": "arts-both-measuring-baking-muffins",
+    "title": "Measuring & Baking Muffins",
+    "category": "arts-enrichment",
+    "subject": "Cooking & Life Skills",
+    "gradeBand": "both",
+    "duration": "40-50 min",
+    "materials": ["Simple muffin recipe", "Measuring cups and spoons", "Mixing bowls", "Muffin tin and liners", "Wooden spoon or whisk"],
+    "description": "A full baking project from measuring dry and wet ingredients through mixing and baking, giving each child age-appropriate jobs within the same recipe.",
+    "steps": [
+      "Read through the recipe together and gather all ingredients and tools before starting.",
+      "Measure dry ingredients (flour, sugar, baking powder) into one bowl, leveling each cup with a flat edge.",
+      "Measure and mix wet ingredients (egg, milk, oil) in a separate bowl.",
+      "Combine the two bowls and stir just until mixed, then spoon batter into muffin liners.",
+      "Bake with adult help at the oven, then let cool and taste-test the results."
+    ],
+    "principle": "Measuring ingredients is hands-on fraction and volume practice long before formal math instruction, and following a multi-step recipe from start to finish builds sequencing skills and the satisfaction of real, edible results.",
+    "adaptUp": "A 3rd grader can take the lead reading the recipe aloud and calculating a doubled batch.",
+    "adaptDown": "A 1st grader can focus on pouring pre-measured ingredients and stirring, with the adult handling exact measuring.",
+    "tags": ["kitchen-skills", "measurement", "sequencing", "math-in-life"]
+  },
+  {
+    "id": "arts-1st-pouring-practice-pitcher",
+    "title": "Pouring Practice with a Small Pitcher",
+    "category": "arts-enrichment",
+    "subject": "Cooking & Life Skills",
+    "gradeBand": "1st",
+    "duration": "10-15 min",
+    "materials": ["Small child-sized pitcher", "Water or dry rice/beans for practice", "Two or three small cups", "Tray to contain spills", "Sponge for cleanup"],
+    "description": "A classic Montessori pouring exercise where a child practices pouring liquid or dry ingredients from a small pitcher into cups without spilling, building control before real cooking tasks.",
+    "steps": [
+      "Set a tray with the pitcher, filled about a third full, and two or three empty cups.",
+      "Practice pouring slowly into one cup at a time, watching the level rise and stopping just before the top.",
+      "Pour the water back into the pitcher and try again, aiming for a steadier stream each round.",
+      "Once comfortable with water, switch to dry rice or beans for a different sensory challenge.",
+      "Clean up any spills with a sponge as part of the activity, not a separate chore."
+    ],
+    "principle": "Pouring is a foundational Montessori practical life exercise that isolates one specific fine-motor and hand-eye coordination skill, letting the child practice a real-world task to mastery through repetition without judgment.",
+    "adaptUp": "A 3rd grader can practice pouring while measuring to a specific line for a recipe, combining pouring control with math.",
+    "tags": ["fine motor", "practical life", "hand-eye coordination", "independence"]
+  },
+  {
+    "id": "arts-3rd-bread-baking-kneading",
+    "title": "Simple Bread Baking & Kneading",
+    "category": "arts-enrichment",
+    "subject": "Cooking & Life Skills",
+    "gradeBand": "3rd",
+    "duration": "60-90 min",
+    "materials": ["Flour, yeast, salt, water, and a little butter or oil", "Large mixing bowl", "Measuring cups and spoons", "Clean surface for kneading", "Loaf pan or baking sheet"],
+    "description": "A from-scratch bread-making project covering measuring, mixing, and hand-kneading dough until it becomes smooth and elastic, then watching it rise and bake.",
+    "steps": [
+      "Measure and mix flour, yeast, and salt in a large bowl, then stir in warm water and a little oil until a shaggy dough forms.",
+      "Turn the dough onto a floured surface and knead by pushing it away with the heel of the hand, folding it back, and turning it a quarter turn, repeating for 5-10 minutes.",
+      "Notice how the dough changes from sticky and rough to smooth and stretchy as gluten develops.",
+      "Shape the dough, place it in a greased pan, and let it rise in a warm spot until roughly doubled.",
+      "Bake with adult help, then let cool before slicing and tasting the finished loaf."
+    ],
+    "principle": "Kneading gives direct, physical feedback about a real physical process happening under the child's hands, embodying the Montessori idea that abstract science concepts are best understood after a concrete, hands-on experience.",
+    "adaptDown": "A 1st grader can help measure and mix, then take a turn kneading for a few minutes before the older child or adult finishes.",
+    "tags": ["kitchen-skills", "sequencing", "science-in-life", "patience"]
+  },
+  {
+    "id": "arts-both-sewing-button-practice",
+    "title": "Learning to Sew a Button",
+    "category": "arts-enrichment",
+    "subject": "Cooking & Life Skills",
+    "gradeBand": "both",
+    "duration": "20-30 min",
+    "materials": ["Large plastic sewing needle (or a real needle for the older child, supervised)", "Thick thread or embroidery floss", "Large buttons", "Scrap fabric or felt", "Scissors"],
+    "description": "A beginner sewing lesson where the child practices threading a needle and stitching a button onto a scrap of fabric, a genuinely useful clothing-repair skill.",
+    "steps": [
+      "Practice threading the needle first, tying a knot at the end of the thread.",
+      "Poke the needle up through the fabric and through one hole of the button, pulling the thread snug.",
+      "Push the needle back down through a second hole and repeat the up-and-down motion 4-6 times.",
+      "Finish by knotting the thread securely on the underside and trimming the excess.",
+      "Try the same technique on a real piece of clothing missing a button, if one is on hand."
+    ],
+    "principle": "Sewing on a button is a genuine, repairable-in-real-life skill that builds fine motor precision and hand-eye coordination while giving the child a concrete sense of self-sufficiency and care for their own belongings.",
+    "adaptUp": "A 3rd grader can move on to a real needle (supervised) and try a simple running stitch on scrap felt.",
+    "adaptDown": "A 1st grader can use a large plastic needle and a big-holed button on burlap or mesh fabric that holds the needle path steady.",
+    "tags": ["fine motor", "practical life", "sewing", "responsibility"]
+  },
+  {
+    "id": "arts-1st-fruit-salad-prep",
+    "title": "Rainbow Fruit Salad Prep",
+    "category": "arts-enrichment",
+    "subject": "Cooking & Life Skills",
+    "gradeBand": "1st",
+    "duration": "20-25 min",
+    "materials": ["A variety of soft fruits (banana, strawberries, orange segments, blueberries)", "Child-safe knife", "Cutting board", "Large mixing bowl", "Spoon for stirring"],
+    "description": "A colorful, low-risk cooking task where the child washes, cuts, and combines several fruits into a shared salad, practicing knife skills and counting colors along the way.",
+    "steps": [
+      "Wash all the fruit together at the sink, checking for any that need extra rinsing.",
+      "Slice the softer fruits (banana, strawberries) with the child-safe knife into bite-sized pieces.",
+      "Peel orange segments apart or count out a small handful of blueberries.",
+      "Combine all the fruit in the big bowl and stir gently to mix without mashing.",
+      "Count how many different colors made it into the bowl before serving."
+    ],
+    "principle": "Combining a real, edible task with informal counting and color sorting shows how academic concepts are naturally embedded in everyday practical life work, rather than needing a separate worksheet to practice the same skills.",
+    "adaptUp": "A 3rd grader can also make a simple yogurt or honey dressing to drizzle over the salad.",
+    "tags": ["kitchen-skills", "fine motor", "independence", "practical life"]
+  },
+  {
+    "id": "arts-3rd-simple-stovetop-cooking-eggs",
+    "title": "Stovetop Cooking: Scrambled Eggs",
+    "category": "arts-enrichment",
+    "subject": "Cooking & Life Skills",
+    "gradeBand": "3rd",
+    "duration": "20-25 min",
+    "materials": ["Eggs", "Small nonstick pan", "Spatula", "Whisk or fork", "Small bowl", "Stovetop with close adult supervision", "Butter or oil"],
+    "description": "A supervised introduction to stovetop cooking where the child cracks, whisks, and scrambles eggs, learning heat awareness and timing alongside the physical steps of cooking.",
+    "steps": [
+      "Crack two eggs into a bowl, checking for shell pieces, and whisk until the yolk and white are fully combined.",
+      "Warm a small pat of butter in the pan over medium-low heat with adult supervision.",
+      "Pour in the eggs and let them sit briefly before gently pushing them across the pan with a spatula.",
+      "Continue pushing and folding the eggs every 15-20 seconds until they are just set but still soft.",
+      "Slide the eggs onto a plate immediately so they don't overcook from residual heat, and taste-test the result."
+    ],
+    "principle": "Cooking with real heat under close supervision is a milestone practical life task for the older elementary child, building risk awareness, timing judgment, and the pride of preparing a real meal for the family.",
+    "adaptDown": "A 1st grader can do all the pre-stove steps (cracking, whisking) and watch the cooking step closely without touching the hot pan.",
+    "tags": ["kitchen-skills", "cooking", "responsibility", "independence"]
+  }
+]
