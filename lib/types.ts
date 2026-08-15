@@ -20,6 +20,7 @@ export interface LessonEntry {
   adaptUp?: string;
   adaptDown?: string;
   tags: string[];
+  resources?: { label: string; url: string }[];
 }
 
 export const CATEGORY_LABELS: Record<Category, string> = {

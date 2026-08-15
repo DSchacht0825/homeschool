@@ -102,6 +102,38 @@ export default function LessonCard({ lesson }: { lesson: LessonEntry }) {
             </div>
           )}
 
+          {lesson.resources && lesson.resources.length > 0 && (
+            <div>
+              <h4 className="text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400 mb-1">
+                Resources
+              </h4>
+              <ul className="flex flex-col gap-1">
+                {lesson.resources.map((r) => (
+                  <li key={r.url}>
+                    <a
+                      href={r.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="inline-flex items-center gap-1.5 text-sm text-sky-700 dark:text-sky-400 hover:underline underline-offset-2"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 20 20"
+                        fill="currentColor"
+                        className="w-4 h-4 shrink-0"
+                        aria-hidden="true"
+                      >
+                        <path d="M4 2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7.414A2 2 0 0 0 13.414 6L10 2.586A2 2 0 0 0 8.586 2H4Zm5 1.5L13.5 8H9.5a.5.5 0 0 1-.5-.5V3.5Z" />
+                      </svg>
+                      {r.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           <div className="flex flex-wrap gap-1.5 pt-1">
             {lesson.tags.map((t) => (
               <span

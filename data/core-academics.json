@@ -959,5 +959,89 @@
     ],
     "principle": "Presenting human history as one continuous dramatic story of fundamental needs met with growing ingenuity, rather than a memorized timeline of eras, gives children of any age an emotionally resonant frame for understanding why history happened the way it did, which each child can then explore further at their own depth.",
     "tags": ["great-lessons", "cosmic-education", "human-history", "montessori-history", "fundamental-needs"]
+  },
+  {
+    "id": "core-both-history-biography-amelia-earhart",
+    "title": "Amelia Earhart: Charting a Life of Flight",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "both",
+    "duration": "30-40 min",
+    "materials": [
+      "the included Amelia Earhart biography PDF, or another living-book biography",
+      "a world map or globe",
+      "string or yarn and pins, or a washable marker",
+      "notebook"
+    ],
+    "description": "Child reads or hears the story of Amelia Earhart's life and pioneering flights, then traces her most famous routes on a map, connecting her courage and record-setting achievements to real geography.",
+    "steps": [
+      "Read the biography together, pausing to talk about what flying was like when Earhart was young and how unusual it was for a woman to become a pilot.",
+      "Locate key places from her story on the map or globe: Atchison, Kansas; the transatlantic route from Newfoundland to Ireland; and Howland Island in the Pacific.",
+      "Use string and pins, or a marker, to trace her 1932 solo transatlantic flight and her final attempted round-the-world route.",
+      "Talk about what it meant for her to be the first woman to fly solo across the Atlantic, and brainstorm other 'firsts' the child admires.",
+      "Have the child narrate or write 2-3 sentences about what they find most impressive about her, adding it to a biography notebook."
+    ],
+    "principle": "Charlotte Mason's living-book approach and Montessori's map work combine naturally in biography study: a vivid life story paired with real geography roots an admired figure's courage in tangible place and time, rather than a list of facts to memorize.",
+    "adaptUp": "Have the child read the 'Final Flight' section closely and discuss how historians handle a mystery with incomplete evidence, since what happened to Earhart is still unknown.",
+    "adaptDown": "Skip the string-tracing and simply point to two or three key locations on a globe while enjoying the story together.",
+    "tags": ["biography", "living-books", "geography", "womens-history", "history-social-studies"],
+    "resources": [
+      { "label": "Amelia Earhart: Sky Pioneer (biography PDF)", "url": "/biographies/amelia-earhart.pdf" }
+    ]
+  },
+  {
+    "id": "core-both-history-biography-selena-quintanilla",
+    "title": "Selena Quintanilla: Music, Culture, and Breaking Barriers",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "both",
+    "duration": "30-40 min",
+    "materials": [
+      "the included Selena Quintanilla biography PDF, or another age-appropriate biography",
+      "access to a couple of her songs to listen to together",
+      "a map to locate Texas and the Texas-Mexico border region",
+      "notebook and colored pencils"
+    ],
+    "description": "Child learns about Selena Quintanilla's rise as a Tejano music star, her Mexican-American heritage, and her lasting cultural influence, then listens to her music and locates the places central to her story on a map.",
+    "steps": [
+      "Read or tell the story of Selena's childhood, her family band Selena y Los Dinos, and how she learned to sing in Spanish even though she grew up speaking mostly English at home.",
+      "Locate Corpus Christi, Texas and the Texas-Mexico border region on a map, talking about Tejano music as a blend of two cultures.",
+      "Listen to one or two of her songs together and talk about what the child notices about the music and language.",
+      "Discuss what it means to be a barrier breaker, connecting Selena's story to a challenge the child has faced or a goal they're working toward.",
+      "Have the child draw a picture or write a few sentences about what they admire about her story for a biography notebook."
+    ],
+    "principle": "Studying a figure connected to real music and living culture, not just a printed page, lets the child experience the 'why' behind someone's fame and gives an emotional, sensory entry point that a fact sheet alone cannot provide.",
+    "adaptUp": "Have the child research how Tejano music blends different traditions and write a short paragraph on how Selena's crossover success changed the genre's reach.",
+    "adaptDown": "Focus mainly on listening to the music and enjoying the story aloud, keeping the map work and discussion brief. A grown-up should preview and lead the section about her death, keeping it simple and gentle for a younger child.",
+    "tags": ["biography", "womens-history", "music", "culture", "history-social-studies"],
+    "resources": [
+      { "label": "Selena Quintanilla: Queen of Tejano Music (biography PDF)", "url": "/biographies/selena-quintanilla.pdf" }
+    ]
+  },
+  {
+    "id": "core-both-history-biography-famous-women-research-booklet",
+    "title": "Famous Women Research Booklet",
+    "category": "core-academics",
+    "subject": "History & Social Studies",
+    "gradeBand": "both",
+    "duration": "45-60 min across multiple sessions",
+    "materials": [
+      "a few age-appropriate biography books or trusted articles about women the child chooses (such as Amelia Earhart, Selena Quintanilla, Frida Kahlo, Sally Ride, or Ruth Bader Ginsburg)",
+      "blank booklet made of stapled or folded paper, one per woman studied",
+      "colored pencils for portraits and illustrations",
+      "a world map for marking where each woman was from or became known"
+    ],
+    "description": "Child picks one or more famous women they're curious about, researches a few real facts, and writes and illustrates a short booklet about her life and achievements, building a personal gallery of admired women over time.",
+    "steps": [
+      "Let the child pick a woman they're excited to learn about, starting from any names already sparking interest, like Amelia Earhart or Selena.",
+      "Read 1-2 sources together and jot down interesting facts on scratch paper: what she did, what obstacles she faced, and why she's remembered.",
+      "Help organize the facts into a simple booklet structure: who she was, what she overcame, what she achieved, and why it matters.",
+      "Have the child write one to two sentences per page in their own words, then illustrate a portrait or a scene from her story.",
+      "Mark her home place or where she became known on a shared world map, and add the finished booklet to a growing collection."
+    ],
+    "principle": "Letting the child choose which admired women to study, one booklet at a time, builds a self-directed gallery of role models and keeps the research process personally motivating rather than assigned, mirroring the same self-selected-topic research tradition already used in Montessori elementary work.",
+    "adaptUp": "Have the child compare two women's stories, noting what obstacles or eras they shared and how each responded differently.",
+    "adaptDown": "Limit to 3-4 pages and let the child dictate sentences for a parent to scribe, focusing mainly on the portrait and admiration for her achievements.",
+    "tags": ["biography", "womens-history", "research", "interest-led", "history-social-studies"]
   }
 ]
